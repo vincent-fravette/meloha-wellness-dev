@@ -164,6 +164,11 @@
 
     .homepage section.hero div.hero__wrapper-heading div.hero__heading h1 {
         margin-block-end: 3rem;
+        font-size: 48px;
+    }
+
+    .homepage section.hero div.hero__wrapper-heading div.hero__heading h1 span {
+        font-size: 25px;
     }
 
     .homepage section.hero div.hero__wrapper-heading div.hero__heading p {
