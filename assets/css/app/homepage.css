@@ -87,9 +87,23 @@
     /* line-height: 1.2; */
     text-transform: lowercase;
     letter-spacing: 0.01rem;
+    display: none;
 }
 
-.homepage section.hero div.hero__wrapper-heading div.hero__heading p {
+.homepage section.hero div.hero__wrapper-heading div.hero__heading p.hero__heading-subtitle {
+    font-family: var(--font-body);
+    /* font-size: 1.125rem; */
+    font-size: 1.125rem;
+    font-style: italic;
+    font-weight: 400;
+    /* line-height: 1.2; */
+    text-transform: lowercase;
+    letter-spacing: 0.01rem;
+    color: var(--color-text-light);
+    margin-block-start: -8px;
+}
+
+.homepage section.hero div.hero__wrapper-heading div.hero__heading p.hero__heading-p {
     display: none;
 }
 
@@ -127,17 +141,17 @@
 
 @media (width >= 768px) {
     .homepage section.hero div.hero__wrapper-heading div.hero__heading {
-        width: 40%;
+        width: 50%;
     }
 
     .homepage section.hero div.hero__wrapper-heading div.hero__heading h1 {
-        margin-block-end: 2rem;
+        /*margin-block-end: 2rem;*/
     }
 
-    .homepage section.hero div.hero__wrapper-heading div.hero__heading p {
+    .homepage section.hero div.hero__wrapper-heading div.hero__heading p.hero__heading-p {
         display: block;
         font-weight: 400;
-        font-size: clamp(0.62rem, 1.5vw, 1.125rem);
+        font-size: 14px;
         color: var(--color-background);
     }
 
@@ -163,17 +177,21 @@
     }
 
     .homepage section.hero div.hero__wrapper-heading div.hero__heading h1 {
-        margin-block-end: 3rem;
+        /*margin-block-end: 3rem;*/
         font-size: 48px;
     }
 
-    .homepage section.hero div.hero__wrapper-heading div.hero__heading h1 span {
+    /* .homepage section.hero div.hero__wrapper-heading div.hero__heading h1 span {
         font-size: 25px;
+    } */
+
+    .homepage section.hero div.hero__wrapper-heading div.hero__heading p.hero__heading-subtitle {
+        font-size: 24px;
     }
 
     .homepage section.hero div.hero__wrapper-heading div.hero__heading p {
-        width: 85%;
-        font-size: 12px;
+        /*width: 85%;*/
+        /*font-size: 12px;*/
     }
 
     .homepage section.hero div.hero__wrapper-heading div.hero__heading a.btn.appointment {
@@ -195,6 +213,10 @@
         width: 71%;
     }
 
+    .homepage section.hero div.hero__wrapper-heading div.hero__heading p.hero__heading-p {
+        width: 70%;
+    }
+
     .homepage section.hero p.hero__tagline {
         display: inline-flex;
         gap: 1rem;
@@ -213,7 +235,7 @@
 
 @media (width >= 1360px) {
     .homepage section.hero div.hero__wrapper-heading div.hero__heading p {
-        width: 60%;
+        /*width: 60%;*/
     }
 }
 
@@ -223,7 +245,7 @@
     }
 
     .homepage section.hero div.hero__wrapper-heading div.hero__heading p {
-        width: 71%;
+        /*width: 71%;*/
     }
 }
 
