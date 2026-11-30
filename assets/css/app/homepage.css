@@ -67,7 +67,7 @@
 .homepage section.hero div.hero__wrapper-heading div.hero__heading h1 {
     color: var(--color-background);
     /* font-size: clamp(2rem, 7vw, 3.5rem); */
-    font-size: clamp(2.25rem, 5vw, 4rem);
+    font-size: clamp(2.25rem, 0.0625rem + 0.03125vw, 4rem);
     font-weight: 500;
     /* line-height: 1.08; */
     line-height: 0.8;
@@ -81,7 +81,7 @@
 .homepage section.hero div.hero__wrapper-heading div.hero__heading h1 span {
     font-family: var(--font-body);
     /* font-size: 1.125rem; */
-    font-size: clamp(1.125rem, 2.5vw, 2rem);
+    font-size: 1.125rem;
     font-style: italic;
     font-weight: 400;
     /* line-height: 1.2; */
@@ -167,7 +167,8 @@
     }
 
     .homepage section.hero div.hero__wrapper-heading div.hero__heading p {
-        width: 110%;
+        width: 85%;
+        font-size: 12px;
     }
 
     .homepage section.hero div.hero__wrapper-heading div.hero__heading a.btn.appointment {
@@ -207,7 +208,7 @@
 
 @media (width >= 1360px) {
     .homepage section.hero div.hero__wrapper-heading div.hero__heading p {
-        width: 100%;
+        width: 60%;
     }
 }
 
