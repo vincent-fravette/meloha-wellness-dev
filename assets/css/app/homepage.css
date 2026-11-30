@@ -336,7 +336,8 @@
     }
 
     .homepage section.approach div.approach__header p {
-        font-size: 1.4375rem;
+        font-size: 1rem;
+        line-height: 1.4;
     }
 
     .homepage section.approach div.approach__cards {
