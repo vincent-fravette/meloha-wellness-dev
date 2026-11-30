@@ -174,7 +174,7 @@
 div#sg-mobile-menu.c-nav__menu-overlay {
     width: 100vw;
     height: 100vh;
-    background-color: #EED1AC;
+    background-color: var(--color-background-alt);
     position: fixed;
     top: 0;
     left: 0;
