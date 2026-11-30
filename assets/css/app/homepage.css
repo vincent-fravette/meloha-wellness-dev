@@ -100,7 +100,6 @@
     text-transform: lowercase;
     letter-spacing: 0.01rem;
     color: var(--color-text-light);
-    margin-block-start: -8px;
 }
 
 .homepage section.hero div.hero__wrapper-heading div.hero__heading p.hero__heading-p {
@@ -186,7 +185,7 @@
     } */
 
     .homepage section.hero div.hero__wrapper-heading div.hero__heading p.hero__heading-subtitle {
-        font-size: 24px;
+        font-size: 20px;
     }
 
     .homepage section.hero div.hero__wrapper-heading div.hero__heading p {
@@ -214,7 +213,7 @@
     }
 
     .homepage section.hero div.hero__wrapper-heading div.hero__heading p.hero__heading-p {
-        width: 70%;
+        width: 85%;
     }
 
     .homepage section.hero p.hero__tagline {
@@ -234,8 +233,8 @@
 }
 
 @media (width >= 1360px) {
-    .homepage section.hero div.hero__wrapper-heading div.hero__heading p {
-        /*width: 60%;*/
+    .homepage section.hero div.hero__wrapper-heading div.hero__heading p.hero__heading-p {
+        width: 75%;
     }
 }
 
@@ -244,8 +243,8 @@
         margin-inline: auto;
     }
 
-    .homepage section.hero div.hero__wrapper-heading div.hero__heading p {
-        /*width: 71%;*/
+    .homepage section.hero div.hero__wrapper-heading div.hero__heading p.hero__heading-p {
+        width: 53%;
     }
 }
 
