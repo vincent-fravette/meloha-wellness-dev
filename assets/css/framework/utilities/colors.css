@@ -1,0 +1,3 @@
+svg.logo.u-color-logo-dark path {fill: var(--color-logo-dark);}
+
+svg.logo.u-color-logo-light path {fill: var(--color-logo-light);}

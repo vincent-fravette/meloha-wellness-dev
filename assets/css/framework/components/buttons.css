@@ -1,0 +1,126 @@
+/* Définit les propriétés communes à tous les boutons du framework. */
+.c-button {
+
+    /* Utilise Flexbox pour aligner facilement le texte et les icônes. */
+    display: inline-flex;
+
+    /* Centre les éléments horizontalement dans le bouton. */
+    align-items: center;
+
+    /* Centre les éléments verticalement dans le bouton. */
+    justify-content: center;
+
+    /* Définit un espacement entre le texte et une éventuelle icône. */
+    gap: var(--space-2);
+
+    /* Définit les espacements internes verticaux et horizontaux. */
+    padding: 0.875rem 1.75rem;
+
+    /* Applique la police principale du projet. */
+    font-family: var(--font-body);
+
+    /* Définit la taille standard du texte du bouton. */
+    font-size: var(--font-size-xs);
+
+    /* Utilise un poids intermédiaire pour améliorer la lisibilité. */
+    font-weight: var(--font-weight-medium);
+
+    /* Transforme les lettres en majuscules pour les boutons du design Me Wellness. */
+    text-transform: uppercase;
+
+    /* Ajoute un léger espacement entre les caractères. */
+    letter-spacing: var(--letter-spacing-button);
+
+    /* Supprime le soulignement lorsque le bouton est un lien HTML. */
+    text-decoration: none;
+
+    /* Définit une bordure transparente pour conserver les mêmes dimensions entre les variantes. */
+    border: var(--border-width) solid transparent;
+
+    /* Applique un léger arrondi aux angles. */
+    border-radius: var(--radius-sm);
+
+    /* Prépare une transition douce lors des interactions. */
+    transition: background-color var(--transition-base), color var(--transition-base), border-color var(--transition-base), opacity var(--transition-base);
+
+    /* Affiche un curseur interactif. */
+    cursor: pointer;
+
+    /* Empêche le texte de passer automatiquement sur plusieurs lignes. */
+    white-space: nowrap;
+
+}
+
+/* Définit le bouton principal utilisé pour les actions importantes. */
+.c-button--primary {
+
+    /* Applique le brun principal de l'identité visuelle. */
+    color: var(--color-text-light);
+
+    /* Applique le fond brun principal. */
+    background-color: var(--color-primary);
+
+    /* Applique une bordure de la même couleur que le fond. */
+    border-color: var(--color-primary);
+
+}
+
+/* Définit le comportement du bouton principal au survol. */
+.c-button--primary:hover {
+
+    /* Applique la couleur de survol de l'identité visuelle. */
+    color: var(--color-primary);
+
+    /* Rend le fond transparent. */
+    background-color: transparent;
+
+    /* Conserve une bordure visible de couleur principale. */
+    border-color: var(--color-primary);
+
+}
+
+/* Définit une grande variante du bouton. */
+.c-button--large {
+
+    /* Augmente les espacements internes. */
+    padding: 1.125rem 2.25rem;
+
+    /* Augmente légèrement la taille du texte. */
+    font-size: var(--font-size-sm);
+
+}
+
+/* Définit un bouton occupant toute la largeur disponible. */
+.c-button--full {
+
+    /* Étire le bouton sur toute la largeur de son conteneur. */
+    width: 100%;
+
+}
+
+.btn {
+    /*background-color: var(--primary);
+    color: var(--bg-color);
+    border-width: 1px;
+    border-style: solid;
+    padding: 16px 20px;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: var(--fw-bold);
+    letter-spacing: 2px;
+    cursor: pointer;*/
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 3rem;
+    /*font-size: 16px;*/
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    line-height: 1.25;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    /*padding: 10px 20px;*/
+    padding: 0.8rem 2.25rem;
+}

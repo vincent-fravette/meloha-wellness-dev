@@ -1,0 +1,102 @@
+html {
+    scroll-padding-block-start: var(--scroll-offset);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-body);
+}
+
+h1 {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-h1);
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--line-height-heading);
+}
+
+h2 {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-h2);
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--line-height-heading);
+}
+
+h3 {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--line-height-heading);
+}
+
+h4 {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-h4);
+    font-weight: var(--font-weight-medium);
+    line-height: var(--line-height-heading);
+}
+
+h5 {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-h5);
+    font-weight: var(--font-weight-medium);
+    line-height: var(--line-height-heading);
+}
+
+h6 {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-h6);
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--line-height-heading);
+}
+
+a {
+    color: inherit;
+    /*text-decoration-thickness: 0.08em;*/ /* Rend le soulignement proportionnel à la taille du texte. */
+    /*text-underline-offset: 0.15em;*/ /* Éloigne légèrement le soulignement du texte pour améliorer sa lisibilité. */
+    text-decoration: none;
+    transition: color var(--transition-fast); /* Anime uniquement la couleur plutôt que toutes les propriétés du lien. */
+}
+
+a:hover {
+    color: var(--color-primary-hover-text);
+}
+
+:focus-visible {
+    outline: 2px solid var(--color-focus); /* Rend le focus clavier visible avec une couleur issue du thème. */
+    outline-offset: 3px; /* Écarte l'indicateur du contour de l'élément pour qu'il reste identifiable. */
+}
+
+::selection {
+    color: var(--color-text-light); /* Utilise un texte clair dans la sélection. */
+    background-color: var(--color-primary); /* Utilise la couleur principale comme fond de sélection. */
+}
+
+hr {
+    /* border: 0;*/ /*Supprime le style de bordure natif qui varie selon les navigateurs. */
+    border-block-start: var(--border-width) var(--border-style) var(--border-color); /* Dessine un séparateur avec les tokens de bordure du thème. */
+}
+
+svg.icon path {
+    fill: var(--color-icon);
+}
+
+svg.icon.light path {
+    fill: var(--color-icon-light);
+}
+
+.disable {
+    pointer-events: none;
+    cursor: default;
+    color: #888;
+    text-decoration: none;
+}

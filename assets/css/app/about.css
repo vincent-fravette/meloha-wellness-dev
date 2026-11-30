@@ -1,0 +1,104 @@
+.about div.l-container {
+    padding-inline: 1rem;
+}
+.about h2 {
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+
+.about p.about__subtitle {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.about p {
+    font-size: 14px;
+    letter-spacing: 0.1px;
+}
+
+.about hr {
+    margin-block: 0.5rem;
+    width: 50px;
+}
+
+.oooh-baby-regular {
+  font-family: "Oooh Baby", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+/*=============================================
+=            HERO            =
+=============================================*/
+
+.about section.hero {
+    background-color: var(--color-background-alt);
+}
+
+.about section.hero  div.l-container-full {
+    padding: 3rem;
+}
+
+.about section.hero  h1 {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.about section.hero  hr {
+    width: 40px;
+    margin-block: 0.5rem;
+}
+
+.about section.hero  p.hero__tagline {
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1;
+}
+
+
+/*=============================================
+=            WHO AM I            =
+=============================================*/
+.about section.who-am-i {}
+
+.about section.who-am-i p {
+    margin-block-end: 1rem;
+}
+
+.about section.who-am-i img {
+    width: 100%;
+}
+
+
+/*=============================================
+=            STORY            =
+=============================================*/
+
+.about section.story blockquote {
+    font-size: 24px;
+    font-weight: 600;
+    font-style: italic;
+    text-align: center;
+}
+
+
+
+
+.about section.signature p {
+    margin-block: 0;
+    line-height: 1;
+}
+
+.about section.signature p.about__signature-p-second {
+    font-size: 48px;
+    margin-block: 0.5rem;
+}
+
+.about section.signature p.about__signature-p-third {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1px;
+}

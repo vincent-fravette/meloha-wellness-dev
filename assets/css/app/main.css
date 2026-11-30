@@ -1,0 +1,14 @@
+main {
+    width: 100%;
+    padding-block-start: 3.75rem!important;
+}
+
+@media (width >=1024px) {
+    main {
+        padding-block-start: 0!important;
+    }
+}
+
+section {
+    margin-block-end: 3rem;
+}

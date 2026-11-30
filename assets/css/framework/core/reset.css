@@ -1,0 +1,182 @@
+/* ========================================================================== */
+/* RESET CSS GÉNÉRIQUE                                                       */
+/* Version : 1.0                                                            */
+/* Mise à jour : novembre 2026                                               */
+/*                                                                          */
+/* Objectif : fournir une base neutre et accessible pour différents projets */
+/* web, sans imposer de palette, de typographie de marque ou de framework.  */
+/*                                                                          */
+/* Ce fichier normalise quelques comportements utiles. Il ne remplace pas  */
+/* les styles de base, le thème graphique ni les styles des composants.     */
+/* ========================================================================== */
+
+/* -------------------------------------------------------------------------- */
+/* 1. Modèle de boîte                                                         */
+/* -------------------------------------------------------------------------- */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box; /* Inclut le padding et la bordure dans les dimensions déclarées. */
+}
+
+/* -------------------------------------------------------------------------- */
+/* 2. Marges par défaut                                                       */
+/* -------------------------------------------------------------------------- */
+
+*:not(dialog) {
+    margin: 0; /* Laisse le projet définir ses espacements plutôt que ceux du navigateur. */
+}
+
+/* -------------------------------------------------------------------------- */
+/* 3. Élément racine et corps du document                                     */
+/* -------------------------------------------------------------------------- */
+
+html {
+    -webkit-text-size-adjust: 100%; /* Évite les redimensionnements automatiques inattendus du texte sur certains navigateurs mobiles. */
+    text-size-adjust: 100%; /* Déclare la même intention avec la propriété CSS standard. */
+}
+
+body {
+    min-block-size: 100vh; /* Fournit un minimum de hauteur égal au viewport comme solution de repli. */
+    min-block-size: 100svh; /* Utilise le petit viewport pour tenir compte des barres d'interface mobiles visibles. */
+    line-height: 1.5; /* Donne une hauteur de ligne de base confortable et facilement remplaçable par le thème. */
+    overflow-wrap: break-word; /* Évite qu'une longue URL ou chaîne sans espace déborde de son conteneur. */
+}
+
+/* -------------------------------------------------------------------------- */
+/* 4. Titres et paragraphes                                                   */
+/* -------------------------------------------------------------------------- */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    text-wrap: balance; /* Équilibre les lignes des titres courts lorsque le navigateur prend la propriété en charge. */
+}
+
+p {
+    text-wrap: pretty; /* Améliore les retours à la ligne ; à retirer si une page contient énormément de texte et que la performance prime. */
+}
+
+/* -------------------------------------------------------------------------- */
+/* 5. Listes                                                                   */
+/* -------------------------------------------------------------------------- */
+
+ul[role="list"],
+ul[role="link"],
+ol[role="list"] {
+    list-style: none; /* Retire les marqueurs uniquement aux listes explicitement destinées à être stylisées. */
+    padding-inline-start: 0; /* Supprime leur retrait initial sans supposer une direction gauche-droite. */
+}
+
+/* Les listes sans role="list" conservent leurs puces ou leur numérotation natives. */
+
+/* -------------------------------------------------------------------------- */
+/* 6. Médias et contenus intégrés                                             */
+/* -------------------------------------------------------------------------- */
+
+img,
+picture,
+video,
+canvas,
+svg,
+iframe {
+    display: block; /* Évite l'espace de ligne de base présent sur les éléments en ligne. */
+    max-inline-size: 100%; /* Empêche le média de dépasser la largeur disponible de son conteneur. */
+}
+
+img,
+video {
+    block-size: auto; /* Préserve les proportions intrinsèques lorsque la largeur est contrainte. */
+}
+
+/* -------------------------------------------------------------------------- */
+/* 7. Contrôles de formulaire                                                 */
+/* -------------------------------------------------------------------------- */
+
+button,
+input,
+optgroup,
+select,
+textarea {
+    font: inherit; /* Fait hériter aux contrôles la famille, la taille, le poids et la hauteur de ligne du texte environnant. */
+}
+
+/*
+ * Les apparences natives, bordures, fonds, couleurs et indicateurs de focus
+ * des contrôles sont volontairement conservés.
+ * Personnaliser ces éléments dans le thème permet de ne pas dégrader les
+ * cases à cocher, boutons radio, listes déroulantes ou états de focus.
+ */
+
+/* -------------------------------------------------------------------------- */
+/* 8. Tableaux et éléments sémantiques                                        */
+/* -------------------------------------------------------------------------- */
+
+table {
+    border-collapse: collapse; /* Évite l'espacement natif entre cellules pour obtenir une grille cohérente. */
+}
+
+address {
+    font-style: normal; /* Évite que l'adresse soit automatiquement affichée en italique par le navigateur. */
+}
+
+/* -------------------------------------------------------------------------- */
+/* 9. Attribut hidden                                                         */
+/* -------------------------------------------------------------------------- */
+
+[hidden]:not([hidden="until-found"]) {
+    display: none !important; /* Maintient le masquage de l'attribut hidden même si une règle de display le contredit. */
+}
+
+/* L'état hidden="until-found" est volontairement exclu afin de préserver la recherche dans la page. */
+
+/* -------------------------------------------------------------------------- */
+/* 10. Préférence utilisateur : réduction des animations                      */
+/* -------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important; /* Supprime le défilement animé lorsque l'utilisateur demande moins de mouvement. */
+        animation-duration: 0.01ms !important; /* Réduit au minimum la durée des animations non essentielles. */
+        animation-iteration-count: 1 !important; /* Empêche les animations répétées ou infinies. */
+        animation-delay: 0ms !important; /* Évite d'imposer une attente avant l'affichage du résultat animé. */
+        transition-duration: 0.01ms !important; /* Réduit au minimum la durée des transitions CSS. */
+        transition-delay: 0ms !important; /* Supprime l'attente avant le début des transitions. */
+    }
+}
+
+/* -------------------------------------------------------------------------- */
+/* 11. Accessibilité du focus                                                 */
+/* -------------------------------------------------------------------------- */
+
+/*
+ * Aucun outline n'est supprimé dans ce reset.
+ * Les navigateurs conservent donc leur indicateur de focus natif.
+ * Si le projet personnalise :focus-visible, vérifier le contraste et la
+ * visibilité de l'indicateur sur tous les arrière-plans utilisés.
+ */
+
+/* -------------------------------------------------------------------------- */
+/* 12. Règles volontairement laissées au projet                              */
+/* -------------------------------------------------------------------------- */
+
+/*
+ * Les choix suivants ne sont pas imposés ici :
+ * - le défilement fluide (scroll-behavior: smooth) ;
+ * - les couleurs de sélection (::selection) ;
+ * - les couleurs et soulignements des liens ;
+ * - les espacements de navigation et de listes ;
+ * - les marges de scroll pour les en-têtes fixes (:target, [id]) ;
+ * - les transitions des composants ;
+ * - les dimensions minimales ou maximales propres à une mise en page ;
+ * - l'isolation d'un conteneur applicatif (#root, #__next, etc.).
+ *
+ * Ces règles dépendent du design, de l'architecture ou des composants du
+ * projet et doivent être définies dans les feuilles de styles appropriées.
+*/

@@ -1,0 +1,51 @@
+.u-block {display: block;}
+
+.u-inline {display: inline;}
+
+.u-inline-block {display: inline-block;}
+
+.u-flex {display: flex;}
+
+.u-grid {display: grid;}
+
+.u-hidden {display: none;}
+
+.u-visible {visibility: visible;}
+
+.u-invisible {visibility: hidden;}
+
+.u-overflow-hidden {overflow: hidden;}
+
+.u-overflow-auto {overflow: auto;}
+
+.u-overflow-x-auto {overflow-x: auto;}
+
+.u-overflow-y-auto {overflow-y: auto;}
+
+/* --------------------------------------------------
+   ACCESSIBILITY
+   -------------------------------------------------- */
+
+/* Masque visuellement un contenu tout en le maintenant accessible aux lecteurs d'écran. */
+.u-sr-only {
+    /* Positionne l'élément de manière absolue pour ne pas perturber la mise en page. */
+    position: absolute;
+    /* Réduit sa largeur à un pixel. */
+    width: 1px;
+    /* Réduit sa hauteur à un pixel. */
+    height: 1px;
+    /* Supprime les espacements internes. */
+    padding: 0;
+    /* Supprime les bordures. */
+    margin: -1px;
+    /* Masque les débordements. */
+    overflow: hidden;
+    /* Réduit l'espace occupé à un pixel. */
+    clip: rect(0, 0, 0, 0);
+    /* Utilise le découpage moderne pour masquer le contenu. */
+    clip-path: inset(50%);
+    /* Empêche le texte de revenir à la ligne. */
+    white-space: nowrap;
+    /* Supprime l'affichage visuel de la bordure. */
+    border: 0;
+}

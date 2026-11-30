@@ -1,0 +1,41 @@
+
+.l-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+}
+
+.l-flex--row {flex-direction: row;}
+
+.l-flex--column {flex-direction: column;}
+
+.l-flex--row-reverse {flex-direction: row-reverse;}
+
+.l-flex--column-reverse {flex-direction: column-reverse;}
+
+.l-flex--start {justify-content: flex-start;}
+
+.l-flex--center {justify-content: center;}
+
+.l-flex--end {justify-content: flex-end;}
+
+
+.l-flex--between {justify-content: space-between;}
+
+.l-flex--around {justify-content: space-around;}
+
+.l-flex--align-start {align-items: flex-start;}
+
+.l-flex--align-center {align-items: center;}
+
+.l-flex--align-end {align-items: flex-end;}
+
+.l-flex--align-stretch {align-items: stretch;}
+
+.l-flex--gap-sm {gap: var(--space-2);}
+
+.l-flex--gap-md {gap: var(--space-4);}
+
+.l-flex--gap-lg {gap: var(--space-6);}
+
+.l-flex--nowrap {flex-wrap: nowrap;}

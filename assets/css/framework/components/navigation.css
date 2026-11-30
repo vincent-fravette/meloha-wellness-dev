@@ -1,0 +1,317 @@
+.c-nav {
+    width: 100%;
+    height: 100%;
+    padding: var(--space-4);
+}
+
+/** MOBILE **/
+
+.c-nav__mobile {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.c-nav__mobile a.c-nav__logo {
+    height: 32px;
+    z-index: var(--z-index-nav);
+}
+
+.c-nav__mobile.is-open a.c-nav__logo {
+    z-index: var(--z-index-overlay);
+}
+
+.c-nav__mobile a.c-nav__logo svg.logo-m {
+    height: 100%;
+}
+
+.c-nav__mobile a.c-nav__logo svg.logo-m path {
+    transition: fill 0.5s ease-in-out;
+}
+
+.c-nav__mobile.is-open a.c-nav__logo svg.logo-m path {
+    fill: hsl(34, 64%, 72%);
+    transition: fill 0.5s ease-in-out;
+}
+
+.c-nav__mobile div.c-nav__menu-burger {
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    z-index: var(--z-index-nav);
+}
+
+.c-nav__mobile.is-open div.c-nav__menu-burger.is-animate {
+    z-index: var(--z-index-overlay);
+    /*background-color: var(--color-primary);*/
+}
+
+.c-nav__mobile.is-open div.c-nav__menu-burger.is-animate span.c-nav__menu-bar {
+    background-color: transparent;
+}
+
+.c-nav__mobile.is-open div.c-nav__menu-burger.is-animate span.c-nav__menu-bar::before {
+    bottom: 0;
+    transform: rotate(-45deg);
+    transition: bottom 300ms cubic-bezier(0.23, 1, 0.32, 1), transform 300ms 300ms cubic-bezier(0.23, 1, 0.32, 1);
+    background-color: hsl(34, 64%, 72%);
+}
+
+.c-nav__mobile.is-open div.c-nav__menu-burger.is-animate span.c-nav__menu-bar::after {
+    top: 0;
+    transform: rotate(45deg);
+    transition: top 300ms cubic-bezier(0.23, 1, 0.32, 1), transform 300ms 300ms cubic-bezier(0.23, 1, 0.32, 1);
+    background-color: hsl(34, 64%, 72%);
+}
+
+.c-nav__mobile div.c-nav__menu-burger span.c-nav__menu-bar,
+.c-nav__mobile div.c-nav__menu-burger span.c-nav__menu-bar::before,
+.c-nav__mobile div.c-nav__menu-burger span.c-nav__menu-bar::after {
+    display: inline-block;
+    width: 32px;
+    height: 4px;
+    background-color: var(--color-primary);
+}
+
+.c-nav__mobile div.c-nav__menu-burger span.c-nav__menu-bar::before,
+.c-nav__mobile div.c-nav__menu-burger span.c-nav__menu-bar::after {
+    content: "";
+    position: absolute;
+    left: 0;
+}
+
+.c-nav__mobile div.c-nav__menu-burger span.c-nav__menu-bar::before {
+    bottom: 14px;
+    transition: bottom 300ms 300ms cubic-bezier(0.23, 1, 0.32, 1), transform 300ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.c-nav__mobile div.c-nav__menu-burger span.c-nav__menu-bar {
+    position: relative;
+    /*transform: translateY(14px);*/
+    transition: all 0ms 300ms;
+}
+
+.c-nav__mobile div.c-nav__menu-burger span.c-nav__menu-bar::after {
+    top: 14px;
+    transition: top 300ms 300ms cubic-bezier(0.23, 1, 0.32, 1), transform 300ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/** DESKTOP **/
+
+.c-nav__desktop {
+    display: none;
+}
+
+.c-nav__desktop {
+    width: 100%;
+    height: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 32px;
+}
+
+.c-nav__desktop a.c-nav__logo {
+    height: 40px;
+}
+
+.c-nav__desktop a.c-nav__logo svg.logo-meloha {
+    height: 100%;
+}
+
+.c-nav__desktop ul.c-nav__nav-links {
+    display: flex;
+    gap: 1rem;
+}
+
+.c-nav__desktop ul.c-nav__nav-links li.c-nav__nav-item {
+    text-transform: uppercase;
+    font-weight: var(--font-weight-medium);
+}
+
+.c-nav__desktop ul.c-nav__nav-links li.c-nav__nav-item:hover {
+    color: var(--color-hover-light);
+}
+
+.c-nav__desktop ul.c-nav__nav-links li.c-nav__nav-item::after {
+    content: '';
+    display: block;
+    width: 100%;
+    border-bottom: 1px solid;
+    opacity: 0;
+    -webkit-transition: opacity 0.35s, -webkit-transform 0.35s;
+    transition: opacity 0.35s, transform 0.35s;
+    -webkit-transform: scale(0, 1);
+    transform: scale(0, 1);
+}
+
+.c-nav__desktop ul.c-nav__nav-links li.c-nav__nav-item:hover::after {
+    opacity: 1;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+}
+
+.c-nav__desktop ul.c-nav__nav-links li.c-nav__nav-item a {
+    font-size: 0.75rem;
+    letter-spacing: 0.1rem;
+}
+
+.c-nav__desktop ul.c-nav__user-action {
+    display: flex;
+    height: 1.5625rem;
+    gap: 2rem;
+}
+
+.c-nav__desktop ul.c-nav__user-action li.c-nav__nav-item {}
+.c-nav__desktop ul.c-nav__user-action li.c-nav__nav-item a {}
+.c-nav__desktop ul.c-nav__user-action li.c-nav__nav-item a svg {
+    height: 100%;
+}
+
+/** OVERLAY **/
+
+div#sg-mobile-menu.c-nav__menu-overlay {
+    width: 100vw;
+    height: 100vh;
+    background-color: #EED1AC;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: var(--z-index-nav);
+    overflow: auto;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 1s ease-in-out, visibility 1s ease-in-out;
+    /* display: none;*/
+}
+
+div#sg-mobile-menu.c-nav__menu-overlay.is-visible {
+    opacity: 1;
+    visibility: visible;
+    /* display: block; */
+    transition: opacity 1s ease-in-out, visibility 1s ease-in-out;
+}
+
+div#sg-mobile-menu.c-nav__menu-overlay div#mobile-menu.c-nav__mobile-list {
+    width: calc(100% - 2rem);
+    height: 100%;
+    padding: 0px 0px;
+    margin-inline: auto;
+    position: relative;
+    z-index: var(--z-index-modal);
+}
+
+div#sg-mobile-menu.c-nav__menu-overlay div#mobile-menu.c-nav__mobile-list nav {
+    height: 100%;
+    gap: var(--space-7);
+}
+
+div#sg-mobile-menu.c-nav__menu-overlay div#mobile-menu.c-nav__mobile-list nav ul {
+    text-transform: uppercase;
+    text-align: center;
+}
+
+div#sg-mobile-menu.c-nav__menu-overlay div#mobile-menu.c-nav__mobile-list nav ul.c-nav__mobile-nav-links {
+    /*gap: clamp();*/
+}
+
+div#sg-mobile-menu.c-nav__menu-overlay div#mobile-menu.c-nav__mobile-list nav ul.c-nav__mobile-nav-links a.c-nav__mobile-link {
+    font-weight: var(--font-weight-semibold);
+    font-size: clamp(1rem, -1.6667rem + 13.3333vw, 2rem);
+}
+
+div#sg-mobile-menu.c-nav__menu-overlay div#mobile-menu.c-nav__mobile-list nav ul.c-nav__mobile-user-action {
+    gap: clamp(2rem, -3.3333rem + 26.6667vw, 4rem);
+    /*margin-block-end: var(--space-7);*/
+}
+
+div#sg-mobile-menu.c-nav__menu-overlay div#mobile-menu.c-nav__mobile-list nav ul.c-nav__mobile-user-action li {
+    /*height: 36px;*/
+    height: clamp(2.25rem, 0.25rem + 10vw, 3rem);
+}
+
+div#sg-mobile-menu.c-nav__menu-overlay div#mobile-menu.c-nav__mobile-list nav ul.c-nav__mobile-user-action li a.c-nav__mobile-link svg {
+    height: 100%;
+}
+
+div#sg-mobile-menu.c-nav__menu-overlay div#mobile-menu.c-nav__mobile-list nav a.btn {
+    font-size: clamp(0.75rem, 0.084rem + 3.33vw, 1rem);
+    /*font-size: clamp(0.75rem, 0.084rem + 6.25vw, 1.75rem);*/
+}
+
+@media screen and (768px <= width < 1024px) {
+    div#sg-mobile-menu.c-nav__menu-overlay div#mobile-menu.c-nav__mobile-list nav ul {
+        margin-block-end: 2.75rem;
+    }
+    div#sg-mobile-menu.c-nav__menu-overlay div#mobile-menu.c-nav__mobile-list nav a.btn {
+        width: 25rem;
+        font-size: 1.25rem;
+    }
+}
+
+@media screen and (width >= 1024px) {
+    .c-nav {
+        padding: 0;
+    }
+
+    .c-nav__mobile {
+        display: none;
+    }
+
+    .c-nav__desktop {
+        display: flex;
+        padding-inline: 0;
+    }
+
+    header.is-scrolled div.c-nav__desktop a.c-nav__logo svg path {
+        fill: var(--color-primary);
+    }
+
+    .c-nav__desktop ul.c-nav__nav-links {
+        color: var(--color-text-light);
+    }
+
+    header.is-scrolled div.c-nav__desktop ul.c-nav__nav-links {
+        color: var(--color-primary);
+    }
+
+    .c-nav__desktop ul.c-nav__user-action li.c-nav__nav-item a svg path {
+        fill: var(--color-text-light);
+    }
+
+    header.is-scrolled div.c-nav__desktop ul.c-nav__user-action li.c-nav__nav-item a svg path {
+        fill: var(--color-primary);
+    }
+
+    div#sg-mobile-menu.c-nav__menu-overlay {
+        display: none;
+    }
+}
+
+@media (width >=1200px) {
+    .c-nav__desktop a.c-nav__logo {
+        height: 50px;
+    }
+
+    .c-nav__desktop ul.c-nav__nav-links {
+        gap: 2rem;
+    }
+
+    .c-nav__desktop ul.c-nav__nav-links li.c-nav__nav-item a {
+        font-size: 1rem;
+    }
+}
+
+@media screen and (width >= 1600px) {
+    .c-nav__desktop ul.c-nav__nav-links li.c-nav__nav-item a {
+        font-size: 0.8125rem;
+    }
+}
+
+@media (width > 1920px) {
+    .c-nav {
+        max-width: 1920px;
+        margin-inline: auto;
+    }
+}

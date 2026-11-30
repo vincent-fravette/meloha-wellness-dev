@@ -1,0 +1,762 @@
+/* .homepage h2 {
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1.1px;
+    text-align: center;
+    margin-block-end: 1rem;
+} */
+
+.homepage h2 {
+    text-transform: uppercase;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-block-end: 1rem;
+}
+
+@media (width >= 1200px) {
+    .homepage h2 {
+        text-align: start;
+    }
+}
+
+/*=============================================
+=            HERO            =
+=============================================*/
+
+.homepage section.hero div.l-container-full {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.homepage section.hero picture.hero__bg {
+    width: 100%;
+}
+
+.homepage section.hero picture.hero__bg img {
+    width: 100%;
+}
+
+.homepage section.hero div.hero__overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 2;*/
+    width: 100%;
+    background: rgba(97, 61, 14, 0.7);
+    pointer-events: none;
+}
+
+.homepage section.hero div.hero__wrapper-heading {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 1920px;
+    text-align: center;
+}
+
+.homepage section.hero div.hero__wrapper-heading div.hero__heading {
+    width: 100%;
+}
+
+.homepage section.hero div.hero__wrapper-heading div.hero__heading h1 {
+    color: var(--color-background);
+    /* font-size: clamp(2rem, 7vw, 3.5rem); */
+    font-size: clamp(2.25rem, 5vw, 4rem);
+    font-weight: 500;
+    /* line-height: 1.08; */
+    line-height: 0.8;
+    text-transform: uppercase;
+    letter-spacing: 0.01rem;
+    /* opacity: 0; */
+    /* transform: translateY(28px); */
+    animation: heroFadeIn 900ms cubic-bezier(0.22, 1, 0.36, 1) 250ms forwards;
+}
+
+.homepage section.hero div.hero__wrapper-heading div.hero__heading h1 span {
+    font-family: var(--font-body);
+    /* font-size: 1.125rem; */
+    font-size: clamp(1.125rem, 2.5vw, 2rem);
+    font-style: italic;
+    font-weight: 400;
+    /* line-height: 1.2; */
+    text-transform: lowercase;
+    letter-spacing: 0.01rem;
+}
+
+.homepage section.hero div.hero__wrapper-heading div.hero__heading p {
+    display: none;
+}
+
+.homepage section.hero div.hero__wrapper-heading div.hero__heading a.btn.appointment {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 3rem;
+    margin-top: 2rem;
+    padding: 0.8rem 2.25rem;
+    /* border: 1px solid var(--bg-color); */
+    color: var(--color-background);
+    background: rgba(97, 61, 14, 0.6);
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: 0.08rem;
+    /* text-decoration: none; */
+    text-transform: uppercase;
+    /* transition: background-color 250ms ease, color 250ms ease, border-color 250ms ease, transform 250ms ease; */
+    /* opacity: 0; */
+    /* transform: translateY(28px); */
+    animation: heroFadeIn 900ms cubic-bezier(0.22, 1, 0.36, 1) 650ms forwards;
+    box-shadow: inset 0 0 20px rgba(255, 255, 255, 0);
+    outline: 1px solid;
+    outline-color: rgba(255, 255, 255, 0.5);
+    outline-offset: 0px;
+    text-shadow: none;
+    transition: all 1250ms cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.homepage section.hero p.hero__tagline {
+    display: none;
+}
+
+@media (width >= 768px) {
+    .homepage section.hero div.hero__wrapper-heading div.hero__heading {
+        width: 40%;
+    }
+
+    .homepage section.hero div.hero__wrapper-heading div.hero__heading h1 {
+        margin-block-end: 2rem;
+    }
+
+    .homepage section.hero div.hero__wrapper-heading div.hero__heading p {
+        display: block;
+        font-weight: 400;
+        font-size: clamp(0.62rem, 1.5vw, 1.125rem);
+        color: var(--color-background);
+    }
+
+    .homepage section.hero div.hero__wrapper-heading div.hero__heading a.btn.appointment {
+        margin-block-start: 1rem;
+    }
+}
+
+@media (width >= 1024px) {
+    .homepage section.hero div.hero__overlay {
+        background: linear-gradient(90deg, rgba(97, 61, 14, 1) 0%, rgba(97, 61, 14, 0.8) 40%, rgba(0, 0, 0, 0.14) 80%);
+    }
+
+    .homepage section.hero div.hero__wrapper-heading {
+        width: 54%;
+        justify-content: center;
+        padding: 4.75rem 1.5rem 2rem;
+    }
+
+    .homepage section.hero div.hero__wrapper-heading div.hero__heading {
+        width: 72%;
+        text-align: left;
+    }
+
+    .homepage section.hero div.hero__wrapper-heading div.hero__heading h1 {
+        margin-block-end: 3rem;
+    }
+
+    .homepage section.hero div.hero__wrapper-heading div.hero__heading p {
+        width: 110%;
+    }
+
+    .homepage section.hero div.hero__wrapper-heading div.hero__heading a.btn.appointment {
+        background-color: var(--color-primary);
+    }
+}
+
+@media (width >= 1200px) {
+    .homepage section.hero div.l-container-full {
+            display: flex;
+    justify-content: center;
+    }
+
+    .homepage section.hero div.hero__overlay {
+        background: linear-gradient(90deg, rgba(97, 61, 14, 1) 0%, rgba(97, 61, 14, 0.85) 40%, rgba(0, 0, 0, 0.14) 80%);
+    }
+
+    .homepage section.hero div.hero__wrapper-heading div.hero__heading {
+        width: 71%;
+    }
+
+    .homepage section.hero p.hero__tagline {
+        display: inline-flex;
+        gap: 1rem;
+        position: absolute;
+        z-index: 3;
+        bottom: 1.625rem;
+        color: var(--color-text-light);
+        font-size: 1rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.125rem;
+    }
+
+    .homepage section.hero p.hero__tagline span {}
+}
+
+@media (width >= 1360px) {
+    .homepage section.hero div.hero__wrapper-heading div.hero__heading p {
+        width: 100%;
+    }
+}
+
+@media (width >= 1920px) {
+    .homepage section.hero div.hero__wrapper-heading {
+        margin-inline: auto;
+    }
+
+    .homepage section.hero div.hero__wrapper-heading div.hero__heading p {
+        width: 71%;
+    }
+}
+
+
+/*=============================================
+=            APPROACH            =
+=============================================*/
+
+.homepage section.approach {}
+
+.homepage section.approach div.l-container {
+    padding-inline: 1rem;
+}
+
+.homepage section.approach div.approach__header {
+    text-align: center;
+    margin-block-end: 2rem;
+}
+
+.homepage section.approach div.approach__header p {}
+
+.homepage section.approach div.approach__cards {
+    display: grid;
+    gap: 2rem;
+}
+
+.homepage section.approach div.approach__cards article.approach__card {
+    text-align: center;
+}
+
+.homepage section.approach div.approach__cards article.approach__card div.approach__card-icon {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 1rem 1rem 0 1rem;
+    margin-block-end: 1rem;
+}
+
+.homepage section.approach div.approach__cards article.approach__card div.approach__card-icon img {
+    height: 40px;
+}
+
+.homepage section.approach div.approach__cards article.approach__card div.approach__card-content {
+    padding: 0 2rem 1rem 2rem;
+}
+
+.homepage section.approach div.approach__cards article.approach__card div.approach__card-content h3 {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1.1px;
+    margin-block-end: 0.5rem;
+}
+
+.homepage section.approach div.approach__cards article.approach__card div.approach__card-content p {}
+
+@media (width >= 768px) {
+    .homepage section.approach div.approach__cards {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0 0;
+    }
+
+    .homepage section.approach div.approach__cards article.approach__card {
+        border-right: 1px solid rgba(97, 61, 14, 0.1);
+    }
+
+    .homepage section.approach div.approach__cards article.approach__card:not(:nth-last-child(-n+3)) {
+        border-bottom: 1px solid rgba(97, 61, 14, 0.1);
+    }
+
+    .homepage section.approach div.approach__cards article.approach__card:nth-child(3n) {
+        border-right: none;
+    }
+}
+
+@media (width >= 1200px) {
+    .homepage section.approach div.l-container {
+        display: grid;
+        padding-inline: 0;
+        grid-template-columns: 2fr 5fr;
+    }
+
+    .homepage section.approach div.approach__header {
+        text-align: left;
+        margin-block-end: 0;
+    }
+
+    .homepage section.approach div.approach__header h2 {
+        font-size: 1.3rem;
+    }
+
+    .homepage section.approach div.approach__header p {
+        font-size: 1.4375rem;
+    }
+
+    .homepage section.approach div.approach__cards {
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    .homepage section.approach div.approach__cards article.approach__card {
+        border-left: 1px solid rgba(97, 61, 14, 0.1);
+        border-right: none;
+        border-bottom: none!important;
+    }
+
+    .homepage section.approach div.approach__cards article.approach__card div.approach__card-icon {
+        padding-block-start: 0;
+    }
+
+    .homepage section.approach div.approach__cards article.approach__card div.approach__card-content {
+        padding-inline: 1rem;
+    }
+
+    .homepage section.approach div.approach__cards article.approach__card div.approach__card-content p {
+        font-size: 0.75rem;
+    }
+}
+
+
+/*=============================================
+=            SUPPORT            =
+=============================================*/
+
+.homepage section.support {
+
+}
+
+.homepage section.support l-container {}
+.homepage section.support h2 {}
+
+.homepage section.support div.support__slider-wrapper {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.homepage section.support div.support__slider-wrapper div.support__cards {
+    width: 100vw;
+    display: flex;
+    scroll-snap-type: x mandatory;
+    overflow-x: auto;
+    gap: 16px;
+    /* scroll-behavior: smooth; */
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding: 0px 1rem 1rem 1rem;
+}
+
+.homepage section.support div.support__slider-wrapper div.support__cards article.support__card {
+    width: 227px;
+    height: 454px;
+    box-shadow: 0 0 1rem 4px rgba(0, 0, 0, 0.06);
+    flex: 0 0 auto;
+    scroll-snap-align: center;
+}
+
+.homepage section.support div.support__slider-wrapper div.support__cards article.support__card div.support__card-img {
+    width: 100%;
+}
+
+.homepage section.support div.support__slider-wrapper div.support__cards article.support__card div.support__card-img img {
+    width: 100%;
+}
+
+.homepage section.support div.support__slider-wrapper div.support__cards article.support__card div.support__card-content {
+    width: 100%;
+    height: 227px;
+    padding: 1rem;
+}
+
+.homepage section.support div.support__slider-wrapper div.support__cards article.support__card div.support__card-content h3 {
+    width: 100%;
+    height: 35px;
+    text-transform: uppercase;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    margin-bottom: 16px;
+}
+
+.homepage section.support div.support__slider-wrapper div.support__cards article.support__card div.support__card-content div.wrapper {
+    height: 77%;
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding-block-end: 1rem;
+}
+
+.homepage section.support div.support__slider-wrapper div.support__cards article.support__card div.support__card-content div.wrapper p {
+    width: 100%;
+    font-size: 0.8125rem;
+}
+
+.homepage section.support div.support__slider-wrapper div.support__cards article.support__card div.support__card-content div.wrapper a {
+    display: inline-block;
+    width: 20px;
+}
+
+@media (width >= 1200px) {
+    .homepage section.support div.support__slider-wrapper div.support__cards {
+        scroll-snap-type: initial;
+        padding-inline: 0;
+    }
+}
+
+
+/*=============================================
+=            THE PLACE            =
+=============================================*/
+
+.homepage section.the-place {
+    margin-block-end: 0;
+}
+
+.homepage section.the-place div.l-container {
+    background: linear-gradient(rgba(231, 216, 203, 0.8) 0%, rgba(231, 216, 203, 0.8) 100%), url(../../img/the-place-mob.jpg);
+    background-color: var(--color-background-alt);
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: cover;
+    color: var(--color-primary);
+    padding-inline: 2rem;
+    padding-block: clamp(48px, 5vw, 96px);
+}
+
+.homepage section.the-place h2 {
+    text-align: start;
+    margin-block-end: 24px;
+}
+
+.homepage section.the-place p.the-place__p-first {
+    font-size: 28px;
+    font-weight: 500;
+    margin-block-end: 4px;
+    line-height: 0.9;
+}
+
+.homepage section.the-place p.the-place__p-second {
+    width: 100%;
+    font-size: 14px;
+    font-weight: 300;
+    margin-block-end: 28px;
+}
+
+.homepage section.the-place a.btn {
+    border: 1px solid var(--color-primary);
+}
+
+.homepage section.the-place a.btn:hover {
+    color: var(--color-background-alt);
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+@media screen and (width >= 640px) {
+    .homepage section.the-place div.l-container {
+        padding-inline: 64px;
+    }
+}
+
+@media screen and (width >= 768px) {
+    .homepage section.the-place div.l-container {
+        background: linear-gradient(90deg, rgba(231, 216, 203, 1) 0%, rgba(231, 216, 203, 0.8) 50%, rgba(0, 0, 0, 0) 100%), url(../../img/the-place-tab.jpg);
+        background-repeat: no-repeat;
+        background-position: right;
+        background-size: cover;
+    }
+}
+
+@media screen and (width >= 1024px) {
+    .homepage section.the-place div.l-container {
+        background: linear-gradient(90deg, rgba(231, 216, 203, 1) 0%, rgba(231, 216, 203, 0.8) 50%, rgba(0, 0, 0, 0) 100%), url(../../img/the-place.jpg);
+        background-repeat: no-repeat;
+        background-position: right;
+        background-size: cover;
+    }
+
+    .homepage section.the-place p.the-place__p-first {
+        width: 50%;
+        font-size: 48px;
+        margin-block-end: 16px;
+    }
+
+    .homepage section.the-place p.the-place__p-second {
+        width: 50%;
+        font-size: 18px;
+        margin-block-end: 48px;
+    }
+}
+
+
+/*=============================================
+=            FACIALIST            =
+=============================================*/
+
+.homepage section.facialist {
+    margin-block-end: 0;
+}
+
+.homepage section.facialist  div.l-container {}
+
+.homepage section.facialist  picture img {
+    width: 100%;
+}
+
+.homepage section.facialist  div.facialist__content {
+    background-color: var(--color-surface);
+    padding-block: clamp(48px, 5vw, 96px);
+    padding-inline: 1rem;
+}
+
+.homepage section.facialist  div.facialist__content  h2 {
+    margin-block-end: 24px;
+    text-align: start;
+}
+
+.homepage section.facialist  div.facialist__content  p.facialist__p-first {
+    font-size: 28px;
+    font-weight: 500;
+    margin-block-end: 4px;
+    line-height: 0.9;
+}
+
+.homepage section.facialist  div.facialist__content  p.facialist__p-second {
+    font-size: 14px;
+    font-weight: 300;
+    /* margin-block-end: 8px; */
+    margin-block-end: 28px;
+}
+
+.homepage section.facialist  div.facialist__content  p.facialist__p-third {
+    font-size: 14px;
+    font-weight: 300;
+    margin-block-end: 28px;
+    display: none;
+}
+
+.homepage section.facialist  div.facialist__content  a.btn {
+    border: 1px solid var(--color-primary);
+}
+
+@media (width >= 640px) {
+    .homepage section.facialist  div.facialist__content {
+        padding-inline: 64px;
+    }
+}
+
+@media (width >= 768px) {
+    .homepage section.facialist  div.l-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (width >= 1024px) {
+    .homepage section.facialist  div.facialist__content  p.facialist__p-first {
+        font-size: 48px;
+        margin-block-end: 16px;
+    }
+
+    .homepage section.facialist  div.facialist__content  p.facialist__p-second,
+    .homepage section.facialist  div.facialist__content  p.facialist__p-third {
+        font-size: 18px;
+        margin-block-end: 48px;
+    }
+}
+
+
+/*=============================================
+=            SHOP            =
+=============================================*/
+
+.homepage section.shop {
+    margin-block-end: 0;
+}
+
+.homepage section.shop div.l-container {
+    background-color: #FFF;
+    text-align: center;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    padding-block: 3rem;
+}
+
+.homepage section.shop h2 {}
+
+.homepage section.shop p.shop__tagline {
+    margin-block-end: 32px;
+}
+
+.homepage section.shop div.shop__product-cards {
+    width: 100vw;
+    display: flex;
+    scroll-snap-type: x mandatory;
+    overflow-x: auto;
+    gap: 16px;
+    padding: 0px 16px 32px 16px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.homepage section.shop div.shop__product-cards article.shop__product-card {
+    width: 270px;
+    flex: 0 0 auto;
+    scroll-snap-align: center;
+}
+
+.homepage section.shop div.shop__product-cards article.shop__product-card picture {
+    width: 100%;
+    margin-block-end: 8px;
+}
+
+.homepage section.shop div.shop__product-cards article.shop__product-card picture img {
+    border: 1px solid rgba(97, 61, 14, 0.1);
+}
+
+.homepage section.shop div.shop__product-cards article.shop__product-card div.shop__card-content {}
+
+.homepage section.shop div.shop__product-cards article.shop__product-card div.shop__card-content p.shop__product-name {
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.homepage section.shop div.shop__product-cards article.shop__product-card div.shop__card-content p.shop__product-brand
+{
+    font-size: 14px;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+.homepage section.shop div.shop__product-cards article.shop__product-card div.shop__card-content p.shop__product-price
+{
+    font-weight: 600;
+}
+
+.homepage section.shop a.btn {
+    border: 1px solid var(--color-primary);
+}
+
+@media (width >= 1024px) {
+    .homepage section.shop div.shop__product-cards {
+        scroll-snap-type: initial;
+        overflow: initial;
+    }
+
+    .homepage section.shop div.shop__product-cards article.shop__product-card {
+        width: 185px;
+    }
+}
+
+@media (width >= 1200px) {
+    .homepage section.shop h2 {
+        text-align: center;
+    }
+    .homepage section.shop div.shop__product-cards {
+        padding-inline: 1rem;
+    }
+    
+    .homepage section.shop div.shop__product-cards article.shop__product-card {
+        width: 220px;
+    }
+}
+
+
+/*=============================================
+=            REVIEWS            =
+=============================================*/
+
+.homepage section.reviews {}
+
+.homepage section.reviews div.l-container {
+    padding-block-start: 3rem;
+}
+
+.homepage section.reviews h2 {
+    padding-inline: 1rem;
+}
+
+.homepage section.reviews div.reviews__slider-wrapper {}
+
+.homepage section.reviews div.reviews__slider-wrapper div.reviews__items {
+    width: 100vw;
+    display: flex;
+    scroll-snap-type: x mandatory;
+    overflow-x: auto;
+    gap: 16px;
+    padding: 0 1rem;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.homepage section.reviews div.reviews__slider-wrapper div.reviews__items article.reviews__item-content {
+    width: 270px;
+    height: 155px;
+    background-color: var(--color-background-alt);
+    padding: 1rem 2rem;
+    flex: 0 0 auto;
+    scroll-snap-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.homepage section.reviews div.reviews__slider-wrapper div.reviews__items article.reviews__item-content span.reviews__item-mark {}
+
+.homepage section.reviews div.reviews__slider-wrapper div.reviews__items article.reviews__item-content blockquote.reviews__item-quote {
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    margin-block-end: 0.1rem;
+}
+
+.homepage section.reviews div.reviews__slider-wrapper div.reviews__items article.reviews__item-content div.reviews__item-footer {}
+
+.homepage section.reviews div.reviews__slider-wrapper div.reviews__items article.reviews__item-content div.reviews__item-footer cite.reviews__item-author {
+    font-style: italic;
+}
+
+.homepage section.reviews div.reviews__slider-wrapper div.reviews__items article.reviews__item-content div.reviews__item-footer cite.reviews__item-author span.reviews__item-author-name {
+    font-weight: 600;
+}
+
+.homepage section.reviews div.reviews__slider-wrapper div.reviews__items article.reviews__item-content div.reviews__item-footer cite.reviews__item-author span.reviews__item-author-meta {}
+
+@media (width >= 1024px) {
+    .homepage section.reviews h2 {
+        text-align: center;
+    }
+
+    .homepage section.reviews div.reviews__slider-wrapper {
+        display: flex;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .homepage section.reviews div.reviews__slider-wrapper div.reviews__items {
+        width: initial;
+        padding: 0;
+        scroll-snap-type: initial;
+        gap: 2rem;
+    }
+}

@@ -1,0 +1,38 @@
+
+/*=============================================
+=            HERO            =
+=============================================*/
+
+.booking section.hero {
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+}
+
+.booking section.hero div.l-container-full {
+    padding: 3rem;
+    text-align: center;
+}
+
+.booking section.hero h1 {
+    color: var(--color-text-light);
+    text-transform: uppercase;
+    font-size: 1.75rem;
+    margin-block-end: 1rem;
+}
+
+.booking section.hero hr {}
+
+.booking section.hero p.booking__tagline {
+    margin-block-start: 1rem;
+}
+
+
+/*=============================================
+=            BOOKING            =
+=============================================*/
+
+.booking section.booking__appointment {}
+.booking section.booking__appointment div.l-container {
+    padding-inline: 1rem!important;
+}
+.booking section.booking__appointment div#planity-appointment {}

@@ -1,0 +1,247 @@
+footer {
+    width: 100%;
+    background-color: var(--color-background-alt);
+}
+
+footer div.l-container {
+    padding-block: 64px 8px;
+}
+
+footer h3 {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1.7px;
+}
+
+footer div.footer__logo,
+footer div.footer__tagline,
+footer div.footer__contact,
+footer div.footer__hours,
+footer div.footer__follow-me,
+footer div.footer__legal-privacy-terms-copy {
+    width: 240px;
+    margin-inline: auto;
+}
+
+footer div.footer__logo {
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    margin-block-end: 16px;
+}
+
+footer div.footer__logo svg {
+    height: 100%;
+}
+
+footer div.footer__tagline {
+    margin-block-end: 32px;
+}
+
+footer div.footer__tagline p {
+    font-size: 0.8125rem;
+    text-align: center;
+}
+
+footer div.footer__contact,
+footer div.footer__hours {
+    text-align: center;
+}
+
+footer div.footer__contact a p,
+footer div.footer__contact address,
+footer div.footer__hours p {
+    font-size: 0.75rem;
+    margin-block-start: 0;
+}
+
+footer div.footer__contact {
+    margin-block-end: 1rem;
+}
+
+footer div.footer__hours {
+    margin-block-end: 2rem;
+}
+
+footer div.footer__follow-me {
+    margin-block-end: 2rem;
+}
+
+footer div.footer__follow-me h3 {
+    text-align: center;
+    margin-block-end: 1rem;
+}
+
+footer div.footer__follow-me div.footer__social-media {
+    height: 24px;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-block-end: 1rem;
+}
+
+footer div.footer__follow-me div.footer__social-media svg {
+    height: 100%;
+}
+
+footer div.footer__follow-me a.btn.appointment {
+    width: 100%;
+}
+
+footer div.footer__legal-privacy-terms-copy {
+    width: 256px;
+}
+
+footer div.footer__legal-privacy-terms-copy nav {
+    margin-block-end: 2rem;
+}
+
+footer div.footer__legal-privacy-terms-copy nav ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+footer div.footer__legal-privacy-terms-copy nav ul li {
+    font-size: 9px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+footer div.footer__legal-privacy-terms-copy nav ul li a {}
+
+footer div.footer__legal-privacy-terms-copy p {
+    font-size: 10px;
+    font-weight: 400;
+    text-align: center;
+}
+
+footer div.footer__legal-privacy-terms-copy p {
+    font-size: 10px;
+    font-weight: 400;
+    text-align: center;
+}
+
+@media screen and (width >= 768px) {
+    footer div.l-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        padding-block-end: 2rem;
+    }
+
+    footer div.l-container,
+    footer div.footer__legal-privacy-terms-copy {
+        padding-inline: 2rem;
+    }
+
+    footer div.footer__logo,
+    footer div.footer__tagline,
+    footer div.footer__contact,
+    footer div.footer__hours,
+    footer div.footer__follow-me {
+        width: 213px;
+        margin-inline: 0;
+    }
+
+    footer div.footer__tagline,
+    footer div.footer__hours,
+    footer div.footer__follow-me,
+    footer div.footer__legal-privacy-terms-copy nav {
+        margin-block-end: 0;
+    }
+
+    footer div.footer__contact,
+    footer div.footer__hours,
+    footer div.footer__follow-me h3 {
+        text-align: left;
+    }
+
+    footer div.footer__tagline p,
+    footer div.footer__contact a p,
+    footer div.footer__contact address,
+    footer div.footer__hours p {
+        font-size: 0.8125rem;
+    }
+
+    footer div.footer__follow-me div.footer__social-media {
+        justify-content: flex-start;
+    }
+
+    footer div.footer__legal-privacy-terms-copy {
+        width: 100%;
+        max-width: var(--max-width);
+        display: flex;
+        justify-content: space-between;
+        padding-block: 0.5rem;
+        border-top: 1px solid rgba(97, 61, 14, 0.1);
+    }
+
+    footer div.footer__legal-privacy-terms-copy nav ul {
+        gap: 3rem;
+    }
+}
+
+@media (width >= 1024px) {
+    footer div.footer__logo,
+    footer div.footer__tagline,
+    footer div.footer__contact,
+    footer div.footer__hours,
+    footer div.footer__follow-me {
+        width: 13.5rem;
+    }
+
+    footer div.footer__wrapper div.footer__logo {
+        height: 2.5rem;
+    }
+
+    footer .footer__wrapper.bloc-2 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    footer .footer__wrapper.bloc-2 div.footer__contact {
+        margin-block-end: 0;
+        margin-inline-end: 2rem;
+    }
+}
+
+@media (width >= 1280px) {
+    footer div.l-container,
+    footer div.footer__legal-privacy-terms-copy {
+        padding-inline: 0;
+    }
+
+    footer div.l-container div.footer__wrapper {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+    }
+
+    footer .footer__wrapper.bloc-1,
+    footer div.footer__contact,
+    footer div.footer__hours,
+    footer div.footer__follow-me {
+        width: 276px;
+    }
+
+    footer div.footer__tagline {
+        width: initial;
+    }
+
+    footer div.footer__contact a p,
+    footer div.footer__contact address,
+    footer div.footer__hours p {
+        font-size: 1rem;
+    }
+
+    footer div.footer__wrapper div.footer__logo {
+        width: auto;
+        justify-content: initial;
+        margin: 2.4772rem 1rem 0 0;
+    }
+
+    footer div.footer__tagline p {
+        font-size: 0.875rem;
+        text-align: left;
+    }
+}
