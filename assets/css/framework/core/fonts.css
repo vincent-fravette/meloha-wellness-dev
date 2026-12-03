@@ -46,8 +46,23 @@
 }
 
 @font-face {
-    font-family: "Oooh Baby";src: url("../../../fonts/Oooh_Baby/OoohBaby-Regular.ttf") format("truetype");
+    font-family: "Oooh Baby";src: url("../../../fonts/oooh-baby/OoohBaby-Regular.woff2") format("truetype");
     font-style: normal;
     font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Playfair Display";src: url("../../../fonts/playfair-display/PlayfairDisplay-VariableFont_wght.woff2") format("truetype");
+    font-style: normal;
+    font-weight: 400 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Playfair Display";
+    src: url("../../../fonts/playfair-display/PlayfairDisplay-Italic-VariableFont_wght.woff2") format("truetype");
+    font-style: italic;
+    font-weight: 400 900;
     font-display: swap;
 }

@@ -40,13 +40,18 @@
     }
 }
 
-
 /*=============================================
 =            BOOKING            =
 =============================================*/
 
 .booking section.booking__appointment {
     padding-inline: 16px;
+    margin-block-end: 0;
+}
+
+.booking section.booking__appointment .css-1u1908p {
+    text-transform: uppercase;
+    color: var(--color-primary)!important;
 }
 
 .booking section.booking__appointment div.l-container {
@@ -61,5 +66,9 @@
 
 .booking section.booking__appointment .service_set-module_businessServices-ao4SP .service_set-module_card-TuyMd,
 .booking section.booking__appointment .service-module_businessService-faoEZ .service-module_toggle-MAAsH {
-    background-color: var(--color-surface);
+    /*background-color: var(--color-surface);*/
+}
+
+.booking section.booking__appointment .title-module_title-5XjLY .title-module_index-V5qhP {
+    color: var(--color-background-alt)
 }
