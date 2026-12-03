@@ -45,8 +45,21 @@
 =            BOOKING            =
 =============================================*/
 
-.booking section.booking__appointment {}
+.booking section.booking__appointment {
+    padding-inline: 16px;
+}
+
 .booking section.booking__appointment div.l-container {
     padding-inline: 1rem!important;
 }
 .booking section.booking__appointment div#planity-appointment {}
+
+.booking section.booking__appointment .button-module_button-9td2v.button-module_primary-Careb {
+    background-color: var(--color-primary)!important;
+    color: var(--color-background-alt)!important;
+}
+
+.booking section.booking__appointment .service_set-module_businessServices-ao4SP .service_set-module_card-TuyMd,
+.booking section.booking__appointment .service-module_businessService-faoEZ .service-module_toggle-MAAsH {
+    background-color: var(--color-surface);
+}

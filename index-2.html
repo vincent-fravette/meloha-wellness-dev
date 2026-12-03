@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/app.css">
+    <title>Accueil - Meloha Wellness</title>
+</head>
+
+<body>
+    <header id="header">
+        <!-- NAVBAR -->
+        <nav class="c-nav" aria-label="Navigation">
+            <!-- NAVIGATION MOBILE -->
+            <div class="c-nav__mobile">
+                <!-- LOGO -->
+                <a href="index.html" class="c-nav__logo">
+                    <svg class="logo-m u-color-logo-dark logo" viewBox="0 0 36.6 30">
+                        <path
+                            d="M20.1 14.3c.6-.8.9-1.8.8-2.8h-1.7l.9 2.7zm-1-2.8-.2-.7v-.1L15.1 0H6.5v.9h3.3c.1 0 .1.4.2 1.2 0 .8.1 1.8.1 3v1.6c-.4-.1-.6-.2-.7-.4-.9-1.4-2.3-1.9-3.8-1.9H0c-.3 1.4.6 3 1.8 3.7 1.5.7 2.9.4 4.2-.4.4-.2.9-.4 1.3-.6 1-.3 2.3-.2 2.6.7v14.9c0 1.2 0 2.2-.1 3.1 0 .9-.1 1.4-.1 1.7-.1.8-.4 1.3-1 1.4s-1.2.2-2 .2h-.2v.9h8.3v-.9h-1.5c-.4 0-.7-.1-1.1-.1-.3-.1-.6-.2-.9-.4-.2-.2-.3-.5-.4-.8-.1-.2-.1-.5-.1-.9v-12c.3-.9 1.6-.9 2.6-.7.5.1.9.3 1.3.6l-.2-.8-.8-2.3c-.9.3-1.7.8-2.3 1.7-.1.2-.2.4-.6.5V4.6l.3-.1 2.3 6.6.2.6c.5-.1 1-.2 1.6-.2z" />
+                        <path
+                            d="M34 22.2V.9h2.5V0h-7.4l-7 20.2-2.1-5.9c-.3.4-.7.7-1.1.9-1.5.7-2.9.4-4.2-.4L20 29.4c1.4-4.1 2.8-8.1 4.2-12.2 1.4-4 2.8-8.1 4.1-12.2l.4.1V29h-2.6v1h10.5v-.9h-2.5z" />
+                    </svg>
+                </a>
+                <!-- HAMBURGER -->
+                <div class="c-nav__menu-burger" aria-label="Ouvrir le menu" aria-expanded="false"
+                    aria-controls="mobile-menu">
+                    <span class="c-nav__menu-bar"></span>
+                </div>
+            </div>
+            <!-- NAVIGATION DESKTOP -->
+            <div class="c-nav__desktop">
+                <!-- LOGO -->
+                <a href="index.html" class="c-nav__logo">
+                    <svg class="logo-meloha u-color-logo-light %s logo" viewBox="0 0 59.5 30">
+                        <path
+                            d="M31.5 16.4c-.1-.2-.2-.4-.2-.6 0-.1 0-.2.1-.3.1-.3.2-.6.4-.9l.1-.1c.5-.7 1-1 1.5-1q.45 0 .6.3c.1.1.1.2.1.3s0 .2-.1.3c-.1.3-.3.5-.5.6-.4.4-.8.6-1.3.6-.2 0-.3-.1-.3-.2v-.2c0-.1 0-.2.1-.3s.2-.2.4-.2h.1c.2 0 .3 0 .4-.1.1 0 .2-.1.2-.1.1 0 .1-.1.1-.1s0-.1.1-.1v-.1c-.1 0-.2.1-.3.2s-.3.2-.4.4l-.3.2c-.2.3-.3.6-.3.8s.1.3.4.4h.5q.75 0 1.5-.3c.6-.3 1.3-.6 2-1.1h.1c.1 0 .2.1.2.2s0 .1-.1.2c-.2.2-.5.3-.8.5-.8.5-1.6.8-2.5 1-.2 0-.4.1-.6.1-.6-.1-1-.2-1.2-.4" />
+                        <path
+                            d="M36.8 18.9q-.6-.45-.6-1.2V17c0-.4.1-1.1.2-2 .1-.5.2-1 .3-1.6.4-1.7.9-3.2 1.4-4.5.3-.6.5-1.3.8-1.9s.7-1.2 1.1-1.8c.2-.2.4-.4.6-.5.1 0 .2-.1.3-.1.3 0 .5.1.6.4 0 .1.1.2.1.3v.3c-.3 2.1-1 4.1-2 6s-2 3.3-2.9 4.1c-.1.1-.2.2-.3.2 0 0-.1 0-.1-.1s0-.2.1-.3c0-.1.1-.2.1-.2.6-.6 1.3-1.4 1.9-2.5q1.2-1.95 2.1-4.8c.2-.6.3-1.2.5-2v-.3c0-.2 0-.2-.1-.2s-.2.1-.3.2c-.5.5-.9 1-1.2 1.6-.4.7-.7 1.3-1 1.9-.9 2-1.5 3.9-1.7 5.8-.1.5-.1 1-.1 1.6s.1 1.1.3 1.4c.1.3.3.4.5.4h.1c.4-.1.9-.4 1.4-.8.6-.6 1.4-1.4 2.2-2.5l.1-.1c.1 0 .2 0 .2.1 0 0-.3.5-1.1 1.4-.5.7-1.1 1.3-1.7 1.9-.4.4-.8.5-1.2.5-.3.2-.5.1-.6 0" />
+                        <path
+                            d="M41.2 17.3c-.2-.1-.4-.2-.4-.4s-.1-.3-.1-.4c0-.4.2-.9.5-1.5l.2-.4c.1-.1.2-.2.3-.2.2 0 .3 0 .3.2.1.1.1.2.1.3s0 .2-.1.3q-.45.45-.6 1.2v.4c.3-.3.5-.6.5-1v-.2c0-.2-.2-.3-.3-.3h-.1.1c.1 0 .2-.1.2-.4 0-.1 0-.2.1-.2.3.1.8.2 1.3.3h1.1c.7 0 1.3 0 2-.1.2 0 .2.1.2.2s-.1.2-.2.2c-1.3.1-2.6.2-3.6.2-.4 0-.8 0-1.2-.1-.2 0-.3-.1-.3-.1v-.1c0-.2 0-.4.1-.5s.2-.2.3-.2h.1c.4.1.7.4.9.8 0 .1.1.3.1.4v.2c-.1.6-.4 1.2-.9 1.6-.2.1-.3.2-.5.2.1-.3 0-.3-.1-.4" />
+                        <path
+                            d="M45.6 18.5v-.3c0-.2 0-.4.1-.6v-.2c.2-1.3.5-2.6.8-3.8.4-1.9 1-3.7 1.6-5.2.5-1.3 1-2.4 1.5-3.1.1-.2.3-.3.5-.4.1-.1.2-.1.3-.1.2 0 .3.1.5.2.2.2.3.6.3 1 0 .3 0 .6-.1 1l-.1.2q-.9 3.75-3 7.2c-.3.6-.8 1.1-1.2 1.5-.1 0-.2.1-.2.1h-.2c-.1-.1-.2-.1-.2-.2v-.1c0-.1.1-.2.2-.3q.6-.3 1.2-1.2c1.3-1.8 2.2-3.8 2.8-5.9.1-.4.2-.7.2-.9.1-.5.1-.9.1-1.2 0-.2 0-.4-.1-.6 0-.1-.1-.1-.1-.1l-.2.2-.1.1c-.4.4-.7.9-.9 1.4-.3.5-.5 1-.7 1.5v.1c-.6 1.5-1.2 3.1-1.5 4.8-.3 1.5-.5 2.9-.6 4.1v.7s-.1 0-.1-.1c0 0-.1-.1-.2-.1.4-.5.9-1.1 1.4-1.9l.4-.6c.6-.9 1-1.4 1.2-1.7.2-.2.3-.3.5-.3.1 0 .2 0 .2.1.2.2.4.5.4.9v.1c0 .7.2 1.1.4 1.2h.2c.3 0 .7-.2 1.3-.6.2-.1.3-.1.3-.1h.1c.1 0 .1.1.1.1v.1c0 .1-.3.3-.8.7-.4.3-.7.4-1 .4-.4 0-.6-.2-.8-.6-.1-.3-.2-.6-.3-1.1l-.1-.3c0-.2-.1-.2-.1-.2-.1 0-.1.1-.2.2l-.3.4c-.4.5-.8 1-1.1 1.6l-1 1.1c-.2.3-.3.5-.5.7-.1.2-.3.3-.5.3s-.3-.1-.4-.2" />
+                        <path
+                            d="m51.9 16.9-.1-.1c-.1-.1-.1-.3-.1-.4 0-.2.1-.4.2-.7.2-.5.5-1 1-1.4.4-.3.7-.4 1-.4.1 0 .3 0 .4.1q.3.15.6.6v.3c0 .3 0 .4-.2.4-.1 0-.2-.1-.4-.2 0-.1-.2-.1-.3-.1-.2 0-.4.1-.6.2-.3.3-.6.6-.7 1-.1.2-.1.3-.1.3s0 .1.1.1.1 0 .3-.1l.1-.1c.4-.4.9-.8 1.2-1.2.3-.3.5-.5.7-.6.1 0 .2-.1.3-.1.2 0 .3.1.4.3 0 .1.1.3.1.6v.1c0 .2 0 .4.1.7.1.2.2.3.4.4.1 0 .3.1.4.1h.2c.7-.1 1.4-.5 2.1-1l.3-.2c.1-.1.2-.1.3-.1s.2 0 .2.1v.1c0 .1 0 .1-.1.2l-.4.4c-.7.5-1.4.8-2.2 1h-.3c-.2 0-.5-.1-.8-.2-.4-.2-.7-.7-.8-1.4v-.1c0-.1 0-.2-.1-.2v.2l-.5.5c-.3.4-.7.7-1 1.1-.4.3-.7.4-.9.4-.5-.3-.7-.4-.8-.6M34.1 7.8V.9h2.5V0h-7.4l-7 20.2-2.1-5.9c.3-.4.5-.8.7-1.3 0-.1.1-.2.1-.4s.1-.5 0-.7v-.4h-1.7l.5 1.3.5 1.3v.2c-.3.4-.7.7-1.1.9-1.5.7-2.8.4-4.2-.3L20 29.4c1.4-4.1 2.8-8.1 4.2-12.2S27 9.1 28.3 5.1l.4.1v23.9h-2.6v.9h10.5v-.9H34v-6.9c-4-1.9-5.7-6.6-3.8-10.6.8-1.7 2.2-3 3.9-3.8" />
+                        <path
+                            d="m14.5 14-.8-2.3c-.9.3-1.7.8-2.3 1.7-.1.2-.2.4-.6.5V4.6l.3-.1 2.3 6.6.2.6c.5-.1 1-.2 1.6-.2H19l-.2-.7v-.1L15.1 0H6.5v.9h3.3c.1 0 .1.4.2 1.2 0 .8.1 1.8.1 3v1.6c-.4-.1-.6-.2-.7-.4-.9-1.4-2.3-1.9-3.8-1.9H0c-.3 1.4.6 3 1.8 3.7 1.5.7 2.9.4 4.2-.3.4-.2.9-.4 1.3-.6 1-.3 2.3-.2 2.6.7v17.9c0 .9 0 1.4-.1 1.7-.1.8-.4 1.3-1 1.4s-1.2.2-2 .2h-.3v.9h8.3v-.9h-1.5c-.4 0-.7 0-1.1-.1-.5-.1-.6-.2-.9-.4-.2-.2-.3-.5-.4-.8-.1-.2-.1-.5-.1-.9v-12c.3-.9 1.6-.9 2.6-.7.5.1.9.3 1.3.6z" />
+                    </svg>
+                </a>
+                <!-- NAV LINKS -->
+                <!-- <ul role="link" class="c-nav__nav-links">
+                    <li class="c-nav__nav-item disable"><a href="about.html">à propos</a></li>
+                    <li class="c-nav__nav-item disable"><a href="services.html">prestations</a></li>
+                    <li class="c-nav__nav-item disable"><a href="the-place.html">le lieu</a></li>
+                    <li class="c-nav__nav-item disable"><a href="training.html">formations</a></li>
+                    <li class="c-nav__nav-item disable"><a href="shop.html">shop</a></li>
+                    <li class="c-nav__nav-item disable"><a href="resources.html">ressources</a></li>
+                    <li class="c-nav__nav-item disable"><a href="contact.html">contact</a></li>
+                </ul> -->
+                <ul role="link" class="c-nav__nav-links">
+                    <li class="c-nav__nav-item"><a href="index.html">v1</a></li>
+                    <li class="c-nav__nav-item"><a href="index-2.html">v2</a></li>
+                    <li class="c-nav__nav-item"><a href="index-3.html">v3</a></li>
+                </ul>
+                <!-- USER ACTION -->
+                <ul role="link" class="c-nav__user-action">
+                    <!-- ACCOUNT -->
+                    <li class="c-nav__nav-item disable"><a href="account.html">
+                            <svg class="account %s icon" viewBox="0 0 51.67 48">
+                                <path
+                                    d="M18.21 18.27c-2.02-2.02-3.03-4.57-3.03-7.66s1.01-5.63 3.03-7.62S22.77 0 25.84 0c3.06 0 5.6 1 7.62 2.99q3.03 2.985 3.03 7.62c0 3.09-1.01 5.64-3.03 7.66q-3.03 3.03-7.62 3.03c-4.59 0-5.6-1.01-7.62-3.03ZM0 48v-5.33c0-1.62.47-3.08 1.4-4.37.94-1.29 2.16-2.29 3.67-3.01 3.65-1.61 7.19-2.83 10.61-3.65s6.8-1.24 10.15-1.24 6.73.42 10.15 1.25 6.96 2.05 10.61 3.65c1.53.71 2.76 1.72 3.69 3.01.94 1.29 1.4 2.74 1.38 4.36V48z" />
+                            </svg>
+                        </a></li>
+                    <!-- CART -->
+                    <li class="c-nav__nav-item disable"><a href="cart.html">
+                            <svg class="shopping-bag %s icon" viewBox="0 0 37.33 48">
+                                <path
+                                    d="M3.69 48q-1.53 0-2.61-1.08A3.56 3.56 0 0 1 0 44.31V14.36q0-1.53 1.08-2.61t2.61-1.08h5.95V9.03c0-2.52.87-4.66 2.61-6.41S16.13 0 18.67 0s4.67.88 6.41 2.61 2.61 3.87 2.61 6.41v1.64h5.95q1.53 0 2.61 1.08t1.08 2.61V44.3q0 1.53-1.08 2.61t-2.61 1.08H3.69Zm8-37.33h13.95V9.03c0-1.96-.67-3.62-2.01-4.96s-3-2.01-4.96-2.01-3.62.67-4.96 2.01-2.01 3-2.01 4.96v1.64Zm15.72 9.76c.19-.19.28-.44.28-.75v-6.96h-2.05v6.97c0 .3.09.55.28.75s.44.29.75.28.56-.1.75-.28Zm-16 0c.19-.19.28-.44.28-.75v-6.96H9.64v6.97c0 .3.09.55.28.75s.44.29.75.28.56-.1.75-.28Z" />
+                            </svg>
+                        </a></li>
+                    <!-- LOGOUT -->
+                    <li class="c-nav__nav-item disable"><a href="logout.html">
+                            <svg class="logout %s icon light" viewBox="0 0 48 48">
+                                <path
+                                    d="M4.16 48c-1.15 0-2.13-.41-2.94-1.22S0 44.99 0 43.84V4.16c0-1.15.41-2.13 1.22-2.94S3.01 0 4.16 0h19.89v2.31H4.16c-.46 0-.89.19-1.28.57s-.58.81-.57 1.28v39.69c0 .46.19.88.57 1.27s.81.58 1.28.57h19.89V48zm34.13-14.28-1.73-1.6 6.96-6.96H15.57v-2.31H43.5l-6.96-6.96 1.67-1.67L48 24.05z" />
+                            </svg>
+                        </a></li>
+                </ul>
+            </div>
+        </nav>
+        <!-- OVERLAY MENU MOBILE -->
+        <div class="c-nav__menu-overlay" id="sg-mobile-menu" aria-hidden="true">
+            <!-- MENU MOBILE -->
+            <div class="c-nav__mobile-list" id="mobile-menu" aria-hidden="true" inert>
+                <nav class="u-flex u-flex-column u-justify-center u-items-center">
+                    <!-- NAV LINKS -->
+                    <!-- <ul role="link" class="c-nav__mobile-nav-links u-flex u-flex-column l-flex--gap-md">
+                        <li><a href="about.html" class="c-nav__mobile-link disable">à propos</a></li>
+                        <li><a href="services.html" class="c-nav__mobile-link disable">prestations</a></li>
+                        <li><a href="the-place.html" class="c-nav__mobile-link disable">le lieu</a></li>
+                        <li><a href="training.html" class="c-nav__mobile-link disable">formations</a></li>
+                        <li><a href="shop.html" class="c-nav__mobile-link disable">shop</a></li>
+                        <li><a href="resources" class="c-nav__mobile-link disable">ressources</a></li>
+                        <li><a href="contact.html" class="c-nav__mobile-link disable">contact</a></li>
+                    </ul> -->
+                    <ul role="link" class="c-nav__mobile-nav-links u-flex u-flex-column l-flex--gap-md">
+                        <li><a href="index.html" class="c-nav__mobile-link">v1</a></li>
+                        <li><a href="index-2.html" class="c-nav__mobile-link">v2</a></li>
+                        <li><a href="index-3.html" class="c-nav__mobile-link">v3</a></li>
+                    </ul>
+                    <!-- USER ACTION -->
+                    <ul role="link" class="c-nav__mobile-user-action u-flex l-flex--gap-lg">
+                        <!-- LOGIN -->
+                        <li><a href="login.html" class="c-nav__mobile-link disable">
+                                <svg class="login %s icon light" viewBox="0 0 51.67 48">
+                                    <path
+                                        d="M18.21 18.27c-2.02-2.02-3.03-4.57-3.03-7.66s1.01-5.63 3.03-7.62S22.77 0 25.84 0c3.06 0 5.6 1 7.62 2.99s3.03 4.53 3.03 7.62-1.01 5.64-3.03 7.66q-3.03 3.03-7.62 3.03c-4.59 0-5.6-1.01-7.62-3.03ZM0 48v-5.33c0-1.62.47-3.08 1.4-4.37.94-1.29 2.16-2.29 3.67-3.01 3.65-1.61 7.19-2.83 10.61-3.65s6.8-1.24 10.15-1.24 6.73.42 10.15 1.25 6.96 2.05 10.61 3.65c1.53.71 2.76 1.72 3.69 3.01.94 1.29 1.4 2.74 1.38 4.36V48zm2.84-2.84h45.99v-2.49c0-.94-.31-1.84-.94-2.71s-1.49-1.59-2.6-2.16c-3.32-1.62-6.57-2.79-9.74-3.49s-6.41-1.06-9.71-1.07-6.55.34-9.76 1.05-6.45 1.88-9.71 3.51c-1.09.58-1.96 1.3-2.58 2.16-.63.86-.94 1.77-.94 2.71v2.49ZM31.39 16.2q2.25-2.25 2.25-5.55T31.39 5.1t-5.55-2.25-5.55 2.25-2.25 5.55c0 3.3.75 4.05 2.25 5.55q2.25 2.25 5.55 2.25t5.55-2.25" />
+                                </svg>
+                            </a></li>
+                        <!-- CART -->
+                        <li><a href="cart.html" class="c-nav__mobile-link disable">
+                                <svg class="shopping-bag empty %s icon light" viewBox="0 0 37.33 48">
+                                    <path
+                                        d="M3.69 48q-1.53 0-2.61-1.08A3.56 3.56 0 0 1 0 44.31V14.36q0-1.53 1.08-2.61t2.61-1.08h5.95V9.03c0-2.52.87-4.66 2.61-6.41S16.13 0 18.67 0s4.67.88 6.41 2.61 2.61 3.87 2.61 6.41v1.64h5.95q1.53 0 2.61 1.08t1.08 2.61V44.3q0 1.53-1.08 2.61t-2.61 1.08H3.69Zm0-2.05h29.95c.41 0 .79-.17 1.13-.51.35-.34.52-.72.51-1.13V14.36c0-.41-.17-.79-.51-1.13-.34-.35-.72-.52-1.13-.51h-5.95v6.97c0 .29-.1.54-.29.73-.2.2-.44.29-.75.29s-.55-.1-.73-.29-.28-.44-.28-.73v-6.97H11.69v6.97c0 .29-.1.54-.29.73-.2.2-.44.29-.75.29s-.55-.1-.73-.29-.28-.44-.28-.73v-6.97H3.69c-.41 0-.79.17-1.13.51-.35.34-.52.72-.51 1.13v29.95c0 .41.17.79.51 1.13.34.35.72.52 1.13.51m8-35.28h13.95V9.03c0-1.96-.67-3.62-2.01-4.96s-3-2.01-4.96-2.01-3.62.67-4.96 2.01-2.01 3-2.01 4.96v1.64ZM2.05 45.95V12.72z" />
+                                </svg>
+                            </a></li>
+                        <!-- LOGOUT -->
+                        <li><a href="logout.html" class="c-nav__mobile-link disable">
+                                <svg class="logout %s icon light" viewBox="0 0 48 48">
+                                    <path
+                                        d="M4.16 48c-1.15 0-2.13-.41-2.94-1.22S0 44.99 0 43.84V4.16c0-1.15.41-2.13 1.22-2.94S3.01 0 4.16 0h19.89v2.31H4.16c-.46 0-.89.19-1.28.57s-.58.81-.57 1.28v39.69c0 .46.19.88.57 1.27s.81.58 1.28.57h19.89V48zm34.13-14.28-1.73-1.6 6.96-6.96H15.57v-2.31H43.5l-6.96-6.96 1.67-1.67L48 24.05z" />
+                                </svg>
+                            </a></li>
+                    </ul>
+                    <!-- CTA -->
+                    <a href="booking.html" class="btn c-button c-button--primary c-button--full">prendre rendez-vous</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main class="homepage">
+        <!---------- HERO ---------->
+        <section class="hero">
+            <div class="l-container-full">
+                <!-- IMAGES -->
+                <picture class="hero__bg">
+                    <source media="(min-width: 1024px)" srcset="assets/img/hero/back-2/back-hero.jpg" />
+                    <source media="(min-width: 768px)" srcset="assets/img/hero/back-2/back-hero-tab.jpg" />
+                    <img src="assets/img/hero/back-2/back-hero-mob.jpg" alt="Une personne se fait masser" loading="lazy" />
+                </picture>
+                <!-- OVERLAY -->
+                <div class="hero__overlay"></div>
+                <!-- CONTENT -->
+                <div class="hero__wrapper-heading">
+                    <div class="hero__heading">
+                        <h1>Comprendre<br />votre corps<br /><span>pour mieux en prendre soin</span></h1>
+                        <p class="hero__heading-subtitle">pour mieux en prendre soin</p>
+                        <p class="hero__heading-p">Des protocoles manuels sur-mesure pour relancer, apaiser et rééquilibrer les systèmes du
+                            corps.
+                        </p>
+                        <a class="btn appointment" href="booking.html">prendre rendez-vous</a>
+                    </div>
+                </div>
+                <!-- TAGLINE -->
+                <p class="hero__tagline">
+                    comprendre<span>&xrarr;</span>accompagner<span>&xrarr;</span>transformer<span>&xrarr;</span>entretenir
+                </p>
+            </div>
+        </section>
+        <!---------- APPROACH ---------->
+        <section class="approach">
+            <div class="l-container">
+                <div class="approach__header">
+                    <h2>notre approche</h2>
+                    <p>Une approche manuelle globale qui accompagne les grands systèmes du corps.</p>
+                </div>
+                <div class="approach__cards">
+                    <!-- CARD -->
+                    <article class="approach__card">
+                        <div class="approach__card-icon">
+                            <img src="assets/img/icons/lymphatic.svg" alt="Icône système lymphatique">
+                        </div>
+                        <div class="approach__card-content">
+                            <h3 class="approach__card-content-title">Système Lymphatique</h3>
+                            <p class="approach__card-content-desc">Stimuler, drainer et équilibrer la circulation lymphatique.</p>
+                        </div>
+                    </article>
+                    <!-- CARD -->
+                    <article class="approach__card">
+                        <div class="approach__card-icon">
+                            <img src="assets/img/icons/fasciae.svg" alt="Icône fascias">
+                        </div>
+                        <div class="approach__card-content">
+                            <h3 class="approach__card-content-title">Fascias</h3>
+                            <p class="approach__card-content-desc">Relâcher les tensions profondes et restaurer la mobilité tissulaire.</p>
+                        </div>
+                    </article>
+                    <!-- CARD -->
+                    <article class="approach__card">
+                        <div class="approach__card-icon">
+                            <img src="assets/img/icons/digestive.svg" alt="Icône fascias">
+                        </div>
+                        <div class="approach__card-content">
+                            <h3 class="approach__card-content-title">système digestif</h3>
+                            <p class="approach__card-content-desc">Soutenir la digestion, réduire les inconforts et améliorer le transit.</p>
+                        </div>
+                    </article>
+                    <!-- CARD -->
+                    <article class="approach__card">
+                        <div class="approach__card-icon">
+                            <img src="assets/img/icons/nervous.svg" alt="Icône fascias">
+                        </div>
+                        <div class="approach__card-content">
+                            <h3 class="approach__card-content-title">système nerveux</h3>
+                            <p class="approach__card-content-desc">Apaiser le stress, réguler le système nerveux et favoriser la récupération.</p>
+                        </div>
+                    </article>
+                    <!-- CARD -->
+                    <article class="approach__card">
+                        <div class="approach__card-icon">
+                            <img src="assets/img/icons/hormonal.svg" alt="Icône fascias">
+                        </div>
+                        <div class="approach__card-content">
+                            <h3 class="approach__card-content-title">système hormonal</h3>
+                            <p class="approach__card-content-desc">Réguler les cycles, soutenir l’équilibre hormonal et les transitions.</p>
+                        </div>
+                    </article>
+                    <!-- CARD -->
+                    <article class="approach__card">
+                        <div class="approach__card-icon">
+                            <img src="assets/img/icons/metabolism.svg" alt="Icône fascias">
+                        </div>
+                        <div class="approach__card-content">
+                            <h3 class="approach__card-content-title">métabolisme</h3>
+                            <p class="approach__card-content-desc">Agir sur l’inflammation, optimiser l’énergie et soutenir les fonctions vitales.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!---------- SUPPORT ---------->
+        <section class="support">
+            <div class="l-container">
+                <h2>Des accompagnements adaptés à chaque étape de votre vie.</h2>
+                <div class="support__slider-wrapper">
+                    <div class="support__cards">
+                        <!-- CARD -->
+                        <article class="support__card">
+                            <div class="support__card-img">
+                                <img src="assets/img/post-op.png" alt="Des mains qui massent le ventre">
+                            </div>
+                            <div class="support__card-content">
+                                <h3>Post-Opératoire</h3>
+                                <div class="wrapper">
+                                    <p>Accompagnement spécifique après chirurgie pour favoriser la récupération, réduire l’inflammation et optimiser
+                                        les résultats.</p>
+                                    <a href="">
+                                        <svg class="straight %s icon" viewBox="0 0 54 24" xml:space="preserve">
+                                            <path d="m42.5 9-4.7-4.8L42 0l12 12-12 12-4.2-4.2 4.7-4.8H0V9z" />
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                        <!-- CARD -->
+                        <article class="support__card">
+                            <div class="support__card-img">
+                                <img src="assets/img/pregnant.png" alt="Le ventre d'une femme enceinte">
+                            </div>
+                            <div class="support__card-content">
+                                <h3>Femme Enceinte & Post-Partum</h3>
+                                <div class="wrapper">
+                                    <p>Soulager, drainer et accompagner votre corps tout au long de la grossesse, du post-partum et après
+                                        l’accouchement.</p>
+                                    <a href="">
+                                        <svg class="straight %s icon" viewBox="0 0 54 24" xml:space="preserve">
+                                            <path d="m42.5 9-4.7-4.8L42 0l12 12-12 12-4.2-4.2 4.7-4.8H0V9z" />
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                        <!-- CARD -->
+                        <article class="support__card">
+                            <div class="support__card-img">
+                                <img src="assets/img/endometriosis.png" alt="Des mains sur un ventre">
+                            </div>
+                            <div class="support__card-content">
+                                <h3>Endométriose & SOPK</h3>
+                                <div class="wrapper">
+                                    <p>Agir sur l’inflammation, les douleurs et les tensions pour améliorer votre confort au quotidien.</p>
+                                    <a href="">
+                                        <svg class="straight %s icon" viewBox="0 0 54 24" xml:space="preserve">
+                                            <path d="m42.5 9-4.7-4.8L42 0l12 12-12 12-4.2-4.2 4.7-4.8H0V9z" />
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                        <!-- CARD -->
+                        <article class="support__card">
+                            <div class="support__card-img">
+                                <img src="assets/img/legs.png" alt="Des jambes">
+                            </div>
+                            <div class="support__card-content">
+                                <h3>Rétention d'eau & Jambes Lourdes</h3>
+                                <div class="wrapper">
+                                    <p>Diminuer les gonflements, retrouver légèreté, circulation et mobilité.</p>
+                                    <a href="">
+                                        <svg class="straight %s icon" viewBox="0 0 54 24" xml:space="preserve">
+                                            <path d="m42.5 9-4.7-4.8L42 0l12 12-12 12-4.2-4.2 4.7-4.8H0V9z" />
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                        <!-- CARD -->
+                        <article class="support__card">
+                            <div class="support__card-img">
+                                <img src="assets/img/athletes.png" alt="Des jambes">
+                            </div>
+                            <div class="support__card-content">
+                                <h3>Sportifs</h3>
+                                <div class="wrapper">
+                                    <p>Optimiser la récupération, améliorer les performances et prévenir les blessures.</p>
+                                    <a href="">
+                                        <svg class="straight %s icon" viewBox="0 0 54 24" xml:space="preserve">
+                                            <path d="m42.5 9-4.7-4.8L42 0l12 12-12 12-4.2-4.2 4.7-4.8H0V9z" />
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!---------- THE PLACE ---------->
+        <section class="the-place">
+            <div class="l-container">
+                <h2>le lieu</h2>
+                <p class="the-place__p-first">Ici le temps<br>retrouve sa place.</p>
+                <p class="the-place__p-second">Un espace intime et chaleureux pour vous déposer, vous reconnecter et avancer en toute confiance.</p>
+                <a href="the-place.html" class="btn disable">découvrir le lieu</a>
+            </div>
+        </section>
+        <!---------- FACIALIST ---------->
+        <section class="facialist">
+            <div class="l-container">
+                <picture>
+                    <source media="(min-width: 1024px)" srcset="assets/img/facialist-2.jpg" />
+                    <source media="(min-width: 768px)" srcset="assets/img/facialist-tab-2.jpg" />
+                    <img src="assets/img/facialist-mob-2.jpg" alt="Le visage d'une personne" loading="lazy" />
+                </picture>
+                <div class="facialist__content">
+                    <h2>Le rituel facialiste</h2>
+                    <p class="facialist__p-first">Le visage raconte aussi une histoire</p>
+                    <p class="facialist__p-second">Chaque visage possède sa propre architecture, ses expressions, ses tensions et son évolution.</p>
+                    <p class="facialist__p-third">En tant que facialiste formée, j’associe une lecture morpho-faciale à des techniques manuelles sur mesure afin d’accompagner le visage dans le respect de la physiologie, préserver son harmonie et révéler ce qui lui est propre.</p>
+                    <a href="facialist.html" class="btn disable">découvrir le rituel</a>
+                </div>
+            </div>
+        </section>
+        <!---------- SHOP ---------->
+        <section class="shop">
+            <div class="l-container">
+                <h2>e-Shop</h2>
+                <p class="shop__tagline">Une sélection pensée pour accompagner votre quotidien.</p>
+                <div class="shop__product-cards">
+                    <!-- CARD 1 -->
+                    <article class="shop__product-card">
+                        <picture>
+                            <img src="assets/img/products/apnee/bain-minuit-1.jpg" alt="">
+                        </picture>
+                        <div class="shop__card-content">
+                            <p class="shop__product-name">bain de minuit</p>
+                            <p class="shop__product-brand">apnée</p>
+                            <p class="shop__product-price">00,00 €</p>
+                        </div>
+                    </article>
+                    <!-- CARD 2 -->
+                    <article class="shop__product-card">
+                        <picture>
+                            <img src="assets/img/products/archie/vinaigre-cidre-1.jpg" alt="">
+                        </picture>
+                        <div class="shop__card-content">
+                            <p class="shop__product-name">vinaigre de cidre</p>
+                            <p class="shop__product-brand">archie</p>
+                            <p class="shop__product-price">00,00 €</p>
+                        </div>
+                    </article>
+                    <!-- CARD 3 -->
+                    <article class="shop__product-card">
+                        <picture>
+                            <img src="assets/img/products/kinetic/gel-rafraichissant-1.jpg" alt="">
+                        </picture>
+                        <div class="shop__card-content">
+                            <p class="shop__product-name">gel rafraîchissant</p>
+                            <p class="shop__product-brand">kinetic brand</p>
+                            <p class="shop__product-price">00,00 €</p>
+                        </div>
+                    </article>
+                    <!-- CARD 4 -->
+                    <article class="shop__product-card">
+                        <picture>
+                            <img src="assets/img/products/qre/detox-1.jpg" alt="">
+                        </picture>
+                        <div class="shop__card-content">
+                            <p class="shop__product-name">le detox</p>
+                            <p class="shop__product-brand">Q.Re Paris</p>
+                            <p class="shop__product-price">00,00 €</p>
+                        </div>
+                    </article>
+                    <!-- CARD 5 -->
+                    <article class="shop__product-card">
+                        <picture>
+                            <img src="assets/img/products/sentara/roller-cristal-1.jpg" alt="">
+                        </picture>
+                        <div class="shop__card-content">
+                            <p class="shop__product-name">roller - cristal de roche</p>
+                            <p class="shop__product-brand">sentara holistic</p>
+                            <p class="shop__product-price">00,00 €</p>
+                        </div>
+                    </article>
+                </div>
+                <a href="shop.html" class="btn disable">voir toute la sélection</a>
+            </div>
+        </section>
+        <!---------- REVIEWS ---------->
+        <section class="reviews">
+            <div class="l-container">
+                <h2>ils en parlent mieux que nous</h2>
+                <div class="reviews__slider-wrapper">
+                    <div class="reviews__items">
+                        <!-- TESTIMONIAL -->
+                        <article class="reviews__item-content">
+                            <!-- <span class="reviews__item-mark">"</span> -->
+                            <blockquote class="reviews__item-quote">"Grâce à Mélodie, j’ai retrouvé mon énergie et une vraie légèreté dans mon corps. Chaque séance est un moment précieux pour moi."</blockquote>
+                            <div class="reviews__item-footer">
+                                <cite class="reviews__item-author">
+                                    <span class="reviews__item-author-name">Justine</span>
+                                    <span class="reviews__item-author-meta">, 34 ans</span>
+                                </cite>
+                            </div>
+                        </article>
+                        <!-- TESTIMONIAL -->
+                        <article class="reviews__item-content">
+                            <!-- <span class="reviews__item-mark">"</span> -->
+                            <blockquote class="reviews__item-quote">« Un accompagnement sur-mesure, d’une grande bienveillance. Je me sens enfin écoutée et comprise. »</blockquote>
+                            <div class="reviews__item-footer">
+                                <cite class="reviews__item-author">
+                                    <span class="reviews__item-author-name">Claire</span>
+                                    <span class="reviews__item-author-meta">, 38 ans</span>
+                                </cite>
+                            </div>
+                        </article>
+                        <!-- TESTIMONIAL -->
+                        <article class="reviews__item-content">
+                            <!-- <span class="reviews__item-mark">"</span> -->
+                            <blockquote class="reviews__item-quote">« Des résultats visibles et durables. Mélodie a une expertise rare, et une approche profondément humaine. »</blockquote>
+                            <div class="reviews__item-footer">
+                                <cite class="reviews__item-author">
+                                    <span class="reviews__item-author-name">Marine</span>
+                                    <span class="reviews__item-author-meta">, 31 ans</span>
+                                </cite>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="l-container">
+            <div class="footer__wrapper bloc-1">
+                <div class="footer__logo">
+                    <svg class="logo-meloha u-color-logo-dark %s logo" viewBox="0 0 59.5 30">
+                        <path
+                            d="M31.5 16.4c-.1-.2-.2-.4-.2-.6 0-.1 0-.2.1-.3.1-.3.2-.6.4-.9l.1-.1c.5-.7 1-1 1.5-1q.45 0 .6.3c.1.1.1.2.1.3s0 .2-.1.3c-.1.3-.3.5-.5.6-.4.4-.8.6-1.3.6-.2 0-.3-.1-.3-.2v-.2c0-.1 0-.2.1-.3s.2-.2.4-.2h.1c.2 0 .3 0 .4-.1.1 0 .2-.1.2-.1.1 0 .1-.1.1-.1s0-.1.1-.1v-.1c-.1 0-.2.1-.3.2s-.3.2-.4.4l-.3.2c-.2.3-.3.6-.3.8s.1.3.4.4h.5q.75 0 1.5-.3c.6-.3 1.3-.6 2-1.1h.1c.1 0 .2.1.2.2s0 .1-.1.2c-.2.2-.5.3-.8.5-.8.5-1.6.8-2.5 1-.2 0-.4.1-.6.1-.6-.1-1-.2-1.2-.4" />
+                        <path
+                            d="M36.8 18.9q-.6-.45-.6-1.2V17c0-.4.1-1.1.2-2 .1-.5.2-1 .3-1.6.4-1.7.9-3.2 1.4-4.5.3-.6.5-1.3.8-1.9s.7-1.2 1.1-1.8c.2-.2.4-.4.6-.5.1 0 .2-.1.3-.1.3 0 .5.1.6.4 0 .1.1.2.1.3v.3c-.3 2.1-1 4.1-2 6s-2 3.3-2.9 4.1c-.1.1-.2.2-.3.2 0 0-.1 0-.1-.1s0-.2.1-.3c0-.1.1-.2.1-.2.6-.6 1.3-1.4 1.9-2.5q1.2-1.95 2.1-4.8c.2-.6.3-1.2.5-2v-.3c0-.2 0-.2-.1-.2s-.2.1-.3.2c-.5.5-.9 1-1.2 1.6-.4.7-.7 1.3-1 1.9-.9 2-1.5 3.9-1.7 5.8-.1.5-.1 1-.1 1.6s.1 1.1.3 1.4c.1.3.3.4.5.4h.1c.4-.1.9-.4 1.4-.8.6-.6 1.4-1.4 2.2-2.5l.1-.1c.1 0 .2 0 .2.1 0 0-.3.5-1.1 1.4-.5.7-1.1 1.3-1.7 1.9-.4.4-.8.5-1.2.5-.3.2-.5.1-.6 0" />
+                        <path
+                            d="M41.2 17.3c-.2-.1-.4-.2-.4-.4s-.1-.3-.1-.4c0-.4.2-.9.5-1.5l.2-.4c.1-.1.2-.2.3-.2.2 0 .3 0 .3.2.1.1.1.2.1.3s0 .2-.1.3q-.45.45-.6 1.2v.4c.3-.3.5-.6.5-1v-.2c0-.2-.2-.3-.3-.3h-.1.1c.1 0 .2-.1.2-.4 0-.1 0-.2.1-.2.3.1.8.2 1.3.3h1.1c.7 0 1.3 0 2-.1.2 0 .2.1.2.2s-.1.2-.2.2c-1.3.1-2.6.2-3.6.2-.4 0-.8 0-1.2-.1-.2 0-.3-.1-.3-.1v-.1c0-.2 0-.4.1-.5s.2-.2.3-.2h.1c.4.1.7.4.9.8 0 .1.1.3.1.4v.2c-.1.6-.4 1.2-.9 1.6-.2.1-.3.2-.5.2.1-.3 0-.3-.1-.4" />
+                        <path
+                            d="M45.6 18.5v-.3c0-.2 0-.4.1-.6v-.2c.2-1.3.5-2.6.8-3.8.4-1.9 1-3.7 1.6-5.2.5-1.3 1-2.4 1.5-3.1.1-.2.3-.3.5-.4.1-.1.2-.1.3-.1.2 0 .3.1.5.2.2.2.3.6.3 1 0 .3 0 .6-.1 1l-.1.2q-.9 3.75-3 7.2c-.3.6-.8 1.1-1.2 1.5-.1 0-.2.1-.2.1h-.2c-.1-.1-.2-.1-.2-.2v-.1c0-.1.1-.2.2-.3q.6-.3 1.2-1.2c1.3-1.8 2.2-3.8 2.8-5.9.1-.4.2-.7.2-.9.1-.5.1-.9.1-1.2 0-.2 0-.4-.1-.6 0-.1-.1-.1-.1-.1l-.2.2-.1.1c-.4.4-.7.9-.9 1.4-.3.5-.5 1-.7 1.5v.1c-.6 1.5-1.2 3.1-1.5 4.8-.3 1.5-.5 2.9-.6 4.1v.7s-.1 0-.1-.1c0 0-.1-.1-.2-.1.4-.5.9-1.1 1.4-1.9l.4-.6c.6-.9 1-1.4 1.2-1.7.2-.2.3-.3.5-.3.1 0 .2 0 .2.1.2.2.4.5.4.9v.1c0 .7.2 1.1.4 1.2h.2c.3 0 .7-.2 1.3-.6.2-.1.3-.1.3-.1h.1c.1 0 .1.1.1.1v.1c0 .1-.3.3-.8.7-.4.3-.7.4-1 .4-.4 0-.6-.2-.8-.6-.1-.3-.2-.6-.3-1.1l-.1-.3c0-.2-.1-.2-.1-.2-.1 0-.1.1-.2.2l-.3.4c-.4.5-.8 1-1.1 1.6l-1 1.1c-.2.3-.3.5-.5.7-.1.2-.3.3-.5.3s-.3-.1-.4-.2" />
+                        <path
+                            d="m51.9 16.9-.1-.1c-.1-.1-.1-.3-.1-.4 0-.2.1-.4.2-.7.2-.5.5-1 1-1.4.4-.3.7-.4 1-.4.1 0 .3 0 .4.1q.3.15.6.6v.3c0 .3 0 .4-.2.4-.1 0-.2-.1-.4-.2 0-.1-.2-.1-.3-.1-.2 0-.4.1-.6.2-.3.3-.6.6-.7 1-.1.2-.1.3-.1.3s0 .1.1.1.1 0 .3-.1l.1-.1c.4-.4.9-.8 1.2-1.2.3-.3.5-.5.7-.6.1 0 .2-.1.3-.1.2 0 .3.1.4.3 0 .1.1.3.1.6v.1c0 .2 0 .4.1.7.1.2.2.3.4.4.1 0 .3.1.4.1h.2c.7-.1 1.4-.5 2.1-1l.3-.2c.1-.1.2-.1.3-.1s.2 0 .2.1v.1c0 .1 0 .1-.1.2l-.4.4c-.7.5-1.4.8-2.2 1h-.3c-.2 0-.5-.1-.8-.2-.4-.2-.7-.7-.8-1.4v-.1c0-.1 0-.2-.1-.2v.2l-.5.5c-.3.4-.7.7-1 1.1-.4.3-.7.4-.9.4-.5-.3-.7-.4-.8-.6M34.1 7.8V.9h2.5V0h-7.4l-7 20.2-2.1-5.9c.3-.4.5-.8.7-1.3 0-.1.1-.2.1-.4s.1-.5 0-.7v-.4h-1.7l.5 1.3.5 1.3v.2c-.3.4-.7.7-1.1.9-1.5.7-2.8.4-4.2-.3L20 29.4c1.4-4.1 2.8-8.1 4.2-12.2S27 9.1 28.3 5.1l.4.1v23.9h-2.6v.9h10.5v-.9H34v-6.9c-4-1.9-5.7-6.6-3.8-10.6.8-1.7 2.2-3 3.9-3.8" />
+                        <path
+                            d="m14.5 14-.8-2.3c-.9.3-1.7.8-2.3 1.7-.1.2-.2.4-.6.5V4.6l.3-.1 2.3 6.6.2.6c.5-.1 1-.2 1.6-.2H19l-.2-.7v-.1L15.1 0H6.5v.9h3.3c.1 0 .1.4.2 1.2 0 .8.1 1.8.1 3v1.6c-.4-.1-.6-.2-.7-.4-.9-1.4-2.3-1.9-3.8-1.9H0c-.3 1.4.6 3 1.8 3.7 1.5.7 2.9.4 4.2-.3.4-.2.9-.4 1.3-.6 1-.3 2.3-.2 2.6.7v17.9c0 .9 0 1.4-.1 1.7-.1.8-.4 1.3-1 1.4s-1.2.2-2 .2h-.3v.9h8.3v-.9h-1.5c-.4 0-.7 0-1.1-.1-.5-.1-.6-.2-.9-.4-.2-.2-.3-.5-.4-.8-.1-.2-.1-.5-.1-.9v-12c.3-.9 1.6-.9 2.6-.7.5.1.9.3 1.3.6z" />
+                    </svg>
+                </div>
+                <div class="footer__tagline">
+                    <p>Spécialiste du système lymphatique, de l'inflammation, de l'équilibre corporel et facial.</p>
+                </div>
+            </div>
+            <div class="footer__wrapper bloc-2">
+                <div class="footer__contact">
+                    <h3>contact</h3>
+                    <a href="tel:+262692338830">
+                        <p>+262 692 33 88 30</p>
+                    </a>
+                    <a href="mailto:meloha.care@gmail.com">
+                        <p>meloha.care@gmail.com</p>
+                    </a>
+                    <address>66 rue Jules Aubert, Saint-Denis</address>
+                </div>
+                <div class="footer__hours">
+                    <h3>horaires</h3>
+                    <div>
+                        <div>
+                            <p class="footer__hours-place">Saint-Denis</p>
+                            <p class="footer__hours-day">Mercredi & Samedi : 09:00 - 18:30</p>
+                            <p class="footer__hours-day">Jeudi : 09:00 - 18:00</p>
+                        </div>
+                        <div>
+                            <p class="footer__hours-place">Saint-Pierre</p>
+                            <p class="footer__hours-day">Mardi & Vendredi : 09:00 - 18:00</p>
+                        </div>
+
+                    </div>
+                    <p class="u-font-italic">uniquement sur rendez-vous</p>
+                </div>
+            </div>
+            <div class="footer__follow-me">
+                <h3>suivez-moi</h3>
+                <div class="footer__social-media">
+                    <a href="https://www.facebook.com/meloha.care" target="_blank">
+                        <svg class="facebook %s icon" viewBox="0 0 12.9 24">
+                            <path
+                                d="m12 13.5.7-4.3H8.5V6.3C8.5 5.1 9.1 4 11 4h1.9V.3S11.2 0 9.5 0C6.1 0 3.8 2.1 3.8 5.8v3.3H0v4.3h3.8V24h4.7V13.5z">
+                            </path>
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/meloha_care/" target="_blank">
+                        <svg class="instagram %s icon" viewBox="0 0 24 24">
+                            <path
+                                d="M12 5.8c-3.4 0-6.2 2.7-6.2 6.2s2.7 6.2 6.2 6.2 6.2-2.7 6.2-6.2-2.8-6.2-6.2-6.2M12 16c-2.2 0-4-1.8-4-4s1.8-4 4-4 4 1.8 4 4-1.8 4-4 4m7.8-10.4c0 .8-.6 1.4-1.4 1.4S17 6.4 17 5.6s.6-1.4 1.4-1.4 1.4.6 1.4 1.4m4.1 1.5c-.1-1.9-.5-3.6-1.9-5S18.9.3 17 .2C15 0 9 0 7.1.1 5.1.2 3.4.6 2 2S.2 5.1.1 7c-.1 2-.1 8 0 9.9s.5 3.6 1.9 5 3.1 1.8 5 1.9c2 .2 8 .2 10 .1 1.9-.1 3.6-.5 5-1.9s1.8-3.1 1.9-5c.1-2 .1-8 0-9.9M21.4 19c-.4 1-1.2 1.9-2.3 2.3-1.6.6-5.3.5-7.1.5s-5.5.1-7.1-.5c-1-.4-1.9-1.2-2.3-2.3-.6-1.5-.5-5.3-.5-7s-.1-5.5.5-7.1C3 3.9 3.8 3 4.9 2.6c1.6-.6 5.4-.4 7.1-.4s5.5-.1 7.1.5c1 .4 1.9 1.2 2.3 2.3.6 1.6.5 5.3.5 7.1s.1 5.4-.5 6.9">
+                            </path>
+                        </svg>
+                    </a>
+                    <a href="https://wa.me/+262692338630" target="_blank">
+                        <svg class="whatsapp %s icon" viewBox="0 0 23.9 24" xml:space="preserve">
+                            <path
+                                d="M20.4 3.5C18.2 1.2 15.2 0 12 0 5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.7c1.7 1 3.7 1.5 5.7 1.5 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.4M12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.3C2.1 6.4 6.5 2 12 2c2.6 0 5.1 1 7 2.9s2.9 4.4 2.9 7c0 5.5-4.5 9.9-9.9 9.9m5.4-7.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1s-1.3-.5-2.4-1.5c-.9-.8-1.5-1.8-1.7-2.1s0-.5.1-.6.3-.3.4-.5c.2-.1.3-.3.4-.5s0-.4 0-.5c-.1-.1-.7-1.6-1-2.2-.2-.6-.5-.5-.6-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1.1 2.9 1.2 3.1 2.1 3.2 5.1 4.5c.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4s.2-1.3.2-1.4c-.2-.2-.4-.3-.7-.4">
+                            </path>
+                        </svg>
+                    </a>
+                </div>
+                <a href="booking.html" class="btn appointment c-button c-button--primary">prendre rendez-vous</a>
+            </div>
+        </div>
+        <div class="footer__legal-privacy-terms-copy">
+            <nav>
+                <ul role="link">
+                    <li class="nav-item disable"><a href="legal.html">mentions légales</a></li>
+                    <li class="nav-item disable"><a href="privacy.html">confidentialité</a></li>
+                    <li class="nav-item disable"><a href="terms.html">cgv</a></li>
+                </ul>
+            </nav>
+            <p>© 2026 Meloha Wellness</p>
+        </div>
+    </footer>
+    <script src="assets/js/components/navigation.js"></script>
+    <script src="assets/js/app/header.js"></script>
+</body>
+
+</html>
