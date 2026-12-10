@@ -67,5 +67,5 @@
     --max-width: 1200px;
     --border-width: 1px;
     --border-style: solid;
-    --border-color: var(--color-primary);
+    --border-color: rgba(97, 61, 14, 0.2);
 }
