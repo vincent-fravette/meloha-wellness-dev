@@ -53,6 +53,7 @@
     height: 1px;
     background-color: #8a7a71;
 }
+
 .about h4.commitment__label::after {
     content: '';
     position: absolute;
@@ -76,22 +77,69 @@
 
 .about div.divider {
     padding-inline: 1rem;
+    max-width: 1200px;
+    margin-inline: auto;
 }
+
 .about hr {
     border: none;
     border-block-start: var(--border-width) var(--border-style) var(--border-color);
     margin-block: 3rem;
 }
 
-.oooh-baby-regular {
-  font-family: "Oooh Baby", cursive;
-  font-weight: 400;
-  font-style: normal;
+@media (width >= 992px) {
+    .about section.story {
+        /* padding-inline: 1rem; */
+    }
+
+    .about section div.l-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        padding-inline: 1rem;
+    }
+
+    .about section.story div.l-container,
+    .about section.vision.approach div.l-container,
+    .about section.knowledge.commitment div.l-container {
+        align-items: start;
+    }
+
+    .about section.hero div.hero__content,
+    .about section.story div.story__text,
+    .about section.vision div.vision,
+    .about section.knowledge div.knowledge {
+        padding-inline-end: 2rem;
+        border-inline-end: 1px solid var(--border-color);
+    }
+
+    .about div.hero__img,
+    .about section.story div.story__quote,
+    .about section.approach div.approach,
+    .about section.commitment div.commitment {
+        padding-inline-start: 2rem;
+    }
+
+    .about div.divider {
+        padding-inline: 0;
+    }
+}
+
+@media (width >= 1280px) {
+    .about section,
+    .about section div.l-container {
+        padding-inline: 0;
+    }
+
+    .about p {
+        font-size: 1rem;
+    }
 }
 
 /*------ HERO ------*/
 .about section.hero div.hero__content {
     margin-block-end: 2rem;
+    border: none;
 }
 
 .about div.hero__content h1.hero__content-label {
@@ -118,6 +166,16 @@
     border-radius: 2px;
 }
 
+@media (width >= 992px) {
+    .about section.hero {
+        padding-block-start: 5rem;
+    }
+
+    .about div.hero__content h3 {
+        font-size: 3.5rem
+    }
+}
+
 /*------ STORY ------*/
 .about section.story {
     display: flex;
@@ -125,11 +183,7 @@
     gap: 2rem;
 }
 
-.about section.story div.story__text {}
-
 .about div.story__text {}
-
-.about section.story div.story__quote {}
 
 .about div.story__quote blockquote {
     /* font-family: var(--font-heading); */
@@ -148,6 +202,7 @@
     line-height: 0;
     vertical-align: middle;
     opacity: 0.5;
+    display: inline;
 }
 
 .about div.story__quote blockquote span.story__quote-mark:first-child {
@@ -158,11 +213,30 @@
     margin-inline-start: 0.625rem;
 }
 
+@media (width >= 992px) {
+    .about section.story {
+        /* padding-inline: 1rem; */
+    }
+
+    .about div.story__quote blockquote {
+        font-size: 1.6rem;
+        text-align: left;
+        padding: 40px;
+        background-color: transparent;
+    }
+}
+
 /*------ VISION & APPROACH ------*/
 .about section.vision.approach {
     display: flex;
     flex-direction: column;
     gap: 2rem;
+}
+
+@media (width >= 992px) {
+    .about section.vision.approach {
+        /* padding-inline: 1rem; */
+    }
 }
 
 /*------ VISION ------*/
@@ -186,6 +260,16 @@
     display: flex;
     flex-direction: column;
     gap: 2rem;
+}
+
+@media (width >= 992px) {
+    .about section.knowledge.commitment {
+        /* display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+        align-items: start;
+        padding-inline: 1rem; */
+    }
 }
 
 /*------ KNOWLEDGE ------*/
