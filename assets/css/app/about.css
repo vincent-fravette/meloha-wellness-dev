@@ -22,7 +22,8 @@
     background-color: #8a7a71;
 }
 
-.about h2 {
+.about h2,
+.about h4 {
     display: inline-block;
     font-size: 0.75rem;
     text-transform: uppercase;
@@ -34,6 +35,25 @@
 }
 
 .about h2::after {
+    content: '';
+    position: absolute;
+    top: 26px;
+    left: 0;
+    width: 30px;
+    height: 1px;
+    background-color: #8a7a71;
+}
+
+.about h4.knowledge__label::after {
+    content: '';
+    position: absolute;
+    top: 42px;
+    left: 0;
+    width: 30px;
+    height: 1px;
+    background-color: #8a7a71;
+}
+.about h4.commitment__label::after {
     content: '';
     position: absolute;
     top: 26px;
