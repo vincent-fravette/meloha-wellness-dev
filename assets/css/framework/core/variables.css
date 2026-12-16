@@ -14,6 +14,10 @@
     --color-icon: #613D0E;
     --color-icon-light: rgba(97, 61, 14, 0.6);
     --color-focus: #613D0E;
+    --color-border: rgba(97, 61, 14, 0.2);
+    --color-border-light: rgba(97, 61, 14, 0.1);
+    --border-width: 1px;
+    --border-style: solid;
     --font-heading: "Lora", Georgia, serif;
     --font-body: "Montserrat", Arial, sans-serif;
     --font-quote: "Plus Jakarta Sans", sans-serif;
@@ -65,7 +69,4 @@
     --transition-slow: 0.5s ease-in-out;
     --container-width: 1200px;
     --max-width: 1200px;
-    --border-width: 1px;
-    --border-style: solid;
-    --border-color: rgba(97, 61, 14, 0.2);
 }

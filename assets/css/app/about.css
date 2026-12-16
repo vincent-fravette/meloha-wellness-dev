@@ -83,7 +83,7 @@
 
 .about hr {
     border: none;
-    border-block-start: var(--border-width) var(--border-style) var(--border-color);
+    border-block-start: var(--border-width) var(--border-style) var(--color-border);
     margin-block: 3rem;
 }
 
@@ -110,7 +110,7 @@
     .about section.vision div.vision,
     .about section.knowledge div.knowledge {
         padding-inline-end: 2rem;
-        border-inline-end: 1px solid var(--border-color);
+        border-inline-end: 1px solid var(--color-border);
     }
 
     .about div.hero__img,
